@@ -1,3 +1,5 @@
+## Setup
+
 Create a database
 ```
 orientdb> create database plocal:../databases/ProxStor
