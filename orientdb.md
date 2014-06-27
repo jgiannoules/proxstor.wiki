@@ -63,3 +63,18 @@ orientdb {ProxStor}> browse class Location
 0   |#14:0|Study
 ----+-----+-----
 ```
+
+## Basic Queries
+
+What device(s) does Jim own:
+```
+orientdb {ProxStor}> select name from (select expand( out('Own') ) from Person where name = 'Jim' )
+
+----+-----+-------
+#   |@RID |name   
+----+-----+-------
+0   |#-2:1|Nexus 5
+----+-----+-------
+
+1 item(s) found. Query executed in 0.002 sec(s).
+```
