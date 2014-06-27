@@ -1,3 +1,4 @@
 Welcome to the proxstor wiki!
 
-[[ orientdb ]]
+## OrientDB
+[[ orientdb basic proximity schema ]]
