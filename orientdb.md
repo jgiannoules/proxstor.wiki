@@ -33,7 +33,6 @@ Confirm content
 
 ```
 orientdb {ProxStor}> browse class Person
-browse class Person
 
 ----+-----+----+-------
 #   |@RID |name|out_Own
