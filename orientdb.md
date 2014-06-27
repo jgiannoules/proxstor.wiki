@@ -104,3 +104,15 @@ orientdb {ProxStor}> select name from (select expand( out('Own').out('Proximate'
 
 1 item(s) found. Query executed in 0.005 sec(s).
 ```
+
+Who is in the "Study"?
+```orientdb {ProxStor}> select name from (select expand( in('In').in('Proximate').in('Own') ) from Location where name = 'Study' )
+
+----+-----+----
+#   |@RID |name
+----+-----+----
+0   |#-2:1|Jim 
+----+-----+----
+
+1 item(s) found. Query executed in 0.006 sec(s).
+```
