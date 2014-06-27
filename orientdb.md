@@ -31,7 +31,8 @@ orientdb {ProxStor}> create edge In from (select from Sensor where name = 'Beaco
 
 Confirm content
 
-```orientdb {ProxStor}> browse class Person
+```
+orientdb {ProxStor}> browse class Person
 browse class Person
 
 ----+-----+----+-------
