@@ -1,6 +1,11 @@
+Create a database:
 ```
-create class Person extends V
-create class Device extends V
-create class Sensor extends V
-create class Location extends V
+orientdb> create database plocal:../databases/ProxStor
+```
+
+```
+orientdb {ProxStor}> create class Person extends V
+orientdb {ProxStor}> create class Device extends V
+orientdb {ProxStor}> create class Sensor extends V
+orientdb {ProxStor}> create class Location extends V
 ```
