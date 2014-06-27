@@ -4,7 +4,9 @@ Do facilitate this we will introduce the concept of Locality. Locality captures 
 
 - Device (and by extension user)
 - Sensor (and by extension Location)
-- DateTime entered
-- DateTime exited
-- Duration of stay
+- Date/Time entered
+- Date/Time exited
+- Duration
+
+@TODO test
 
