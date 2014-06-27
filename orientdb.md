@@ -78,3 +78,16 @@ orientdb {ProxStor}> select name from (select expand( out('Own') ) from Person w
 
 1 item(s) found. Query executed in 0.002 sec(s).
 ```
+
+Who owns a Mobile type device?
+```
+orientdb {ProxStor}> select name from (select expand( in('Own') ) from Device where type = 'Mobile' )
+
+----+-----+----
+#   |@RID |name
+----+-----+----
+0   |#-2:1|Jim 
+----+-----+----
+
+1 item(s) found. Query executed in 0.003 sec(s).
+```
