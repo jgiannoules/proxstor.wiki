@@ -106,7 +106,8 @@ orientdb {ProxStor}> select name from (select expand( out('Own').out('Proximate'
 ```
 
 Who is in the "Study"?
-```orientdb {ProxStor}> select name from (select expand( in('In').in('Proximate').in('Own') ) from Location where name = 'Study' )
+```
+orientdb {ProxStor}> select name from (select expand( in('In').in('Proximate').in('Own') ) from Location where name = 'Study' )
 
 ----+-----+----
 #   |@RID |name
