@@ -28,3 +28,36 @@ orientdb {ProxStor}> create edge Own from (select from Person where name = 'Jim'
 orientdb {ProxStor}> create edge Proximate from (select from Device where name = 'Nexus 5') to (select from Sensor where name = 'iBeacon')
 orientdb {ProxStor}> create edge In from (select from Sensor where name = 'Beacon') to (select from Location where name = 'Study')
 ```
+
+Confirm content
+
+```orientdb {ProxStor}> browse class Person
+browse class Person
+
+----+-----+----+-------
+#   |@RID |name|out_Own
+----+-----+----+-------
+0   |#11:0|Jim |#12:0  
+----+-----+----+-------
+orientdb {ProxStor}> browse class Device
+
+----+-----+-------+------+------+-------------
+#   |@RID |name   |type  |in_Own|out_Proximate
+----+-----+-------+------+------+-------------
+0   |#12:0|Nexus 5|Mobile|#11:0 |#13:0        
+----+-----+-------+------+------+-------------
+orientdb {ProxStor}> browse class Sensor
+
+----+-----+-------+----+------------
+#   |@RID |name   |type|in_Proximate
+----+-----+-------+----+------------
+0   |#13:0|iBeacon|BLE |#12:0       
+----+-----+-------+----+------------
+orientdb {ProxStor}> browse class Location
+
+----+-----+-----
+#   |@RID |name 
+----+-----+-----
+0   |#14:0|Study
+----+-----+-----
+```
