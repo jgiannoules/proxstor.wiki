@@ -31,6 +31,12 @@ create edge Proximate from (select from Device where name = 'Nexus 5') to (selec
 create edge In from (select from Sensor where name = 'iBeacon') to (select from Location where name = 'Study')
 ```
 
+Which should look like
+```
+Person         Own        Device       Proximate      Sensor      In      Location
+'Jim'       -------->    'Nexus 5'   ------------>   'iBeacon'  ------>    'Study'
+```
+
 Confirm content
 
 ```
