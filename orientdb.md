@@ -66,7 +66,7 @@ orientdb {ProxStor}> browse class Location
 
 ## Basic Queries
 
-What device(s) does Jim own:
+What device(s) does "Jim" own?
 ```
 orientdb {ProxStor}> select name from (select expand( out('Own') ) from Person where name = 'Jim' )
 
@@ -79,7 +79,7 @@ orientdb {ProxStor}> select name from (select expand( out('Own') ) from Person w
 1 item(s) found. Query executed in 0.002 sec(s).
 ```
 
-Who owns a Mobile type device?
+Who owns a "Mobile" type device?
 ```
 orientdb {ProxStor}> select name from (select expand( in('Own') ) from Device where type = 'Mobile' )
 
@@ -90,4 +90,17 @@ orientdb {ProxStor}> select name from (select expand( in('Own') ) from Device wh
 ----+-----+----
 
 1 item(s) found. Query executed in 0.003 sec(s).
+```
+
+Where was "Jim" last known to be?
+```
+orientdb {ProxStor}> select name from (select expand( out('Own').out('Proximate').out('In')) from Person where name = 'Jim' )
+
+----+-----+-----
+#   |@RID |name 
+----+-----+-----
+0   |#-2:1|Study
+----+-----+-----
+
+1 item(s) found. Query executed in 0.005 sec(s).
 ```
