@@ -9,3 +9,7 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 
 ## OrientDB
 [[ orientdb basic proximity schema ]]
+
+## Resources
+
+[[ Helpful links ]]
