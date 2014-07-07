@@ -10,7 +10,7 @@ Do facilitate this we will introduce the concept of Locality. Locality captures 
 
 Start out with a basic schema
 
-"""
+```
 create database plocal:../databases/ProxStor2
 
 create class User extends V
@@ -23,11 +23,11 @@ create class Uses extends E
 create class Identifies extends E
 create class Carried extends E
 create class Sensed extends E
-"""
+```
 
 Load some sample data
 
-"""
+```
 create vertex User set name = 'Frank'
 create vertex User set name = 'Sally'
 
@@ -49,7 +49,7 @@ create edge Identifies from (select from Sensor where name = 'iBeacon') to (sele
 create vertex Locality set name = 'Test Locality', current=True
 create edge Carried from (select from Locality where name = 'Test Locality') to (select from Device where name = 'Nexus 5')
 create edge Sensed from (select from Locality where name = 'Test Locality') to (select from Sensor where name = 'Free Wifi')
-"""
+```
 
 So at this point Sally uses an iPhone 5 and Frank uses a Nexus 5. Starbucks can be identified by the WiFi SSID 'Free Wifi' and the Commons Building has a BLE iBeacon. Only a single Locality current is present, showing Frank at Starbucks.
 
