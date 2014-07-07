@@ -76,3 +76,19 @@ select name from (select expand(out('Sensed').out('Identifies')) from (select ex
 ```
 
 Who is at Starbucks?
+```
+select name from (select expand(out('Carried').in('Uses')) where current=True from (select expand(in('Identifies').in('Sensed') from Location where name = 'Starbucks'))
+```
+
+Which shows only Frank hanging out. Let's add some more data to highlight this operation.
+```
+create vertex User set name = 'Tommy'
+create vertex User set name = 'Veronica'
+
+create vertex Device set name = 'Nexus 7', type = 'Tablet'
+create vertex Device set name = 'Win7 Laptop', type = 'Laptop PC'
+
+create edge Uses from (select from User where name = 'Tommy') to (select from Device where name = 'Nexus 7')
+create edge Uses from (select from User where name = 'Veronica') to (select from Device where name = 'Win7 Laptop')
+
+```
