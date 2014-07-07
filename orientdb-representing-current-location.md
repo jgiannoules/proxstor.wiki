@@ -53,4 +53,9 @@ create edge Sensed from (select from Locality where name = 'Test Locality') to (
 
 So at this point Sally uses an iPhone 5 and Frank uses a Nexus 5. Starbucks can be identified by the WiFi SSID 'Free Wifi' and the Commons Building has a BLE iBeacon. Only a single Locality current is present, showing Frank at Starbucks.
 
+Let's ask some common questions.
 
+Where is Frank?
+
+
+Who is at Starbucks?
