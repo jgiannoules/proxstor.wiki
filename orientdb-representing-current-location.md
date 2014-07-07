@@ -59,7 +59,20 @@ So at this point Sally uses an iPhone 5 and Frank uses a Nexus 5. Starbucks can 
 
 Let's ask some common questions.
 
+Which Locality represents Frank's current location?
+```
+select name from (select expand( out('Uses').in('Carried') where current=False ) from User where name = 'Frank') where current = True
 Where is Frank?
+```
 
+But where IS Frank?
+```
+select name from (select expand(out('Sensed').out('Identifies')) from (select expand(out('Uses').in('Carried')) from User where name = 'Frank') where current=True)
+```
+
+Where has Frank visited?
+```
+select name from (select expand(out('Sensed').out('Identifies')) from (select expand(out('Uses').in('Carried')) from User where name = 'Frank') where current=False)
+```
 
 Who is at Starbucks?
