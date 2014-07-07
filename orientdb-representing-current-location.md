@@ -91,4 +91,12 @@ create vertex Device set name = 'Win7 Laptop', type = 'Laptop PC'
 create edge Uses from (select from User where name = 'Tommy') to (select from Device where name = 'Nexus 7')
 create edge Uses from (select from User where name = 'Veronica') to (select from Device where name = 'Win7 Laptop')
 
+create vertex Locality set name = 'Current Location of Tommy', current=True
+create edge Carried from (select from Locality where name = 'Current Location of Tommy') to (select from Device where name = 'Nexus 7')
+create edge Sensed from (select from Locality where name = 'Current Location of Tommy') to (select from Sensor where name = 'Free Wifi')
+
+create vertex Locality set name = 'Current Location of Veronica', current=True
+create edge Carried from (select from Locality where name = 'Current Location of Veronica') to (select from Device where name = 'Win7 Laptop')
+create edge Sensed from (select from Locality where name = 'Current Location of Veronica') to (select from Sensor where name = 'Free Wifi')
+
 ```
