@@ -40,18 +40,22 @@ create vertex Sensor set name = 'Free Wifi', type = 'WiFi'
 create vertex Location set name = 'Starbucks'
 create vertex Location set name = 'Commons Building'
 
-create edge Uses from (select from Person where name = 'Frank') to (select from Device where name = 'Nexus 5')
-create edge Uses from (select from Person where name = 'Sally') to (select from Device where name = 'iPhone 5')
+create edge Uses from (select from User where name = 'Frank') to (select from Device where name = 'Nexus 5')
+create edge Uses from (select from User where name = 'Sally') to (select from Device where name = 'iPhone 5')
 
 create edge Identifies from (select from Sensor where name = 'Free Wifi') to (select from Location where name = 'Starbucks')
 create edge Identifies from (select from Sensor where name = 'iBeacon') to (select from Location where name = 'Commons Building')
 
-create vertex Locality set name = 'Test Locality', current=True
-create edge Carried from (select from Locality where name = 'Test Locality') to (select from Device where name = 'Nexus 5')
-create edge Sensed from (select from Locality where name = 'Test Locality') to (select from Sensor where name = 'Free Wifi')
+create vertex Locality set name = 'Previous Location of Frank', current=False
+create edge Carried from (select from Locality where name = 'Previous Location of Frank') to (select from Device where name = 'Nexus 5')
+create edge Sensed from (select from Locality where name = 'Previous Location of Frank') to (select from Sensor where name = 'iBeacon')
+
+create vertex Locality set name = 'Current Location of Frank', current=True
+create edge Carried from (select from Locality where name = 'Current Location of Frank') to (select from Device where name = 'Nexus 5')
+create edge Sensed from (select from Locality where name = 'Current Location of Frank') to (select from Sensor where name = 'Free Wifi')
 ```
 
-So at this point Sally uses an iPhone 5 and Frank uses a Nexus 5. Starbucks can be identified by the WiFi SSID 'Free Wifi' and the Commons Building has a BLE iBeacon. Only a single Locality current is present, showing Frank at Starbucks.
+So at this point Sally uses an iPhone 5 and Frank uses a Nexus 5. Starbucks can be identified by the WiFi SSID 'Free Wifi' and the Commons Building has a BLE iBeacon. Frank used to be in the Commons, but has since moved to Starbucks. He is there currently.
 
 Let's ask some common questions.
 
