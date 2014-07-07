@@ -8,5 +8,49 @@ Do facilitate this we will introduce the concept of Locality. Locality captures 
 - Date/Time exited
 - Duration
 
+Start out with a basic schema
+
+"""
+create database plocal:../databases/ProxStor2
+
+create class User extends V
+create class Device extends V
+create class Sensor extends V
+create class Location extends V
+create class Locality extends V
+
+create class Uses extends E
+create class Identifies extends E
+create class Carried extends E
+create class Sensed extends E
+"""
+
+Load some sample data
+
+"""
+create vertex User set name = 'Frank'
+create vertex User set name = 'Sally'
+
+create vertex Device set name = 'Nexus 5', type = 'Mobile'
+create vertex Device set name = 'iPhone 5', type = 'Mobile'
+
+create vertex Sensor set name = 'iBeacon', type = 'BLE'
+create vertex Sensor set name = 'Free Wifi', type = 'WiFi'
+
+create vertex Location set name = 'Starbucks'
+create vertex Location set name = 'Commons Building'
+
+create edge Uses from (select from Person where name = 'Frank') to (select from Device where name = 'Nexus 5')
+create edge Uses from (select from Person where name = 'Sally') to (select from Device where name = 'iPhone 5')
+
+create edge Identifies from (select from Sensor where name = 'Free Wifi') to (select from Location where name = 'Starbucks')
+create edge Identifies from (select from Sensor where name = 'iBeacon') to (select from Location where name = 'Commons Building')
+
+create vertex Locality set name = 'Test Locality', current=True
+create edge Carried from (select from Locality where name = 'Test Locality') to (select from Device where name = 'Nexus 5')
+create edge Sensed from (select from Locality where name = 'Test Locality') to (select from Sensor where name = 'Free Wifi')
+"""
+
+So at this point Sally uses an iPhone 5 and Frank uses a Nexus 5. Starbucks can be identified by the WiFi SSID 'Free Wifi' and the Commons Building has a BLE iBeacon. Only a single Locality current is present, showing Frank at Starbucks.
 
 
