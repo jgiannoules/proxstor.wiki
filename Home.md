@@ -10,12 +10,20 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 < propery graph db >           OrientDB, neo4j, ...
                 
 ```
+## About
 
-## RESTful API
+[[ Basic Queries ]]
 
-[[ REST API ]]
+## Client
+
+[[ Client ]]
+
+## Web API
+
+[[ Web API ]]
 
 ## OrientDB
+
 [[ orientdb basic proximity schema ]]
 
 ## Resources
