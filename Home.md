@@ -5,7 +5,10 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 ```
    < client >                  Android, iOS, Web, any
        |
-  < cloud api >                           
+  < cloud api >                RESTful (Jersey + Tinkerpop)
+       |
+< propery graph db >           OrientDB, neo4j, ...
+                
 ```
 
 ## RESTful API
