@@ -71,3 +71,19 @@ This chapter addresses the question, "how do we model the real world in graph te
 
 [Cypher](http://www.neo4j.org/learn/cypher) is the description and query language used by Neo4j. The language appears to be still evolving, however the learning resources on the Neo4j website look quite excellent. The text from this point will be using Cypher quite a bit, but in the spirit of not locking ProxStor into a single graph database solution I only learned enough Cypher to follow the book examples. Any actual use of Neo4j at this point is planned to be behind [Blueprints](https://github.com/tinkerpop/blueprints/wiki). I will attempt to preserve 'hooks' into the various workflows for execution of underlying database-specific operations. If it becomes necessary to do so I will have to revisit Cypher.
 
+There exists no standard for graph query languages.
+
+In the relational data management technique first we develop a logical model of a domain, then we turn it into a physical model. The text claims this creates a dissonance between the conceptualization of the world and what is actually represented in the database. Graph databases this gap is reduced.
+
+Nuggets:
+* Graph databases are "whiteboard friendly"
+* Graph models and graph queries are "two sides of the same coin"
+* We tend to describe graphs using _specification by example_
+
+In graph modeling you should identify the primary concerns to ensure underlying data model efficiently addresses these concerns.
+
+Steps in a relational model are outlined. Skipped here.
+
+Steps in graph modeling
+* describe and agree upon the domain
+  * text suggests whiteboard
