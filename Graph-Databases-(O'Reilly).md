@@ -28,6 +28,7 @@ This wiki page is meant to collect my notes now that I've completed the book.
     * processing engine
       * _index-free adjacency_? - connected nodes physically "point" to each other
       * _native graph processing_ - term coined in text to indicate a graph db which uses index-free adjacency
+  * classic trades-offs apply. _native *_ variants are not necessarily superior.
 * _graph compute engines_
   * used for offline graph analytics (batch style)
   * equivalent of OLAP
