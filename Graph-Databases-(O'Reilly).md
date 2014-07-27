@@ -9,10 +9,10 @@ This wiki page is meant to collect my notes now that I've completed the book.
 
 ### Ch 1 - Introduction
 
-* (terms) _vertices_ and _edges_, or _nodes_ and _relationships_ (p. 1)
-* the _property graph_ is the most popular variant of the graph model (p. 4)
+* (terms) _vertices_ and _edges_, or _nodes_ and _relationships_
+* the _property graph_ is the most popular variant of the graph model
 * _property graph_ properties include:
-  * contains nodes and relationships
+  * contains nodes and relationships 
   * nodes contain properties
   * relationships are named, directed, always have a start and end node
   * relationships contain properties
@@ -32,3 +32,6 @@ This wiki page is meant to collect my notes now that I've completed the book.
 * _graph compute engines_
   * used for offline graph analytics (batch style)
   * equivalent of OLAP
+* from Figure 1-3
+  * both Neo4j and OrientDB are in the Native Graph Storage/Native Graph Processing quadrant
+  * additional offerings listed are *dex, Affinity 
