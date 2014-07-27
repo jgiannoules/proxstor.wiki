@@ -35,3 +35,10 @@ This wiki page is meant to collect my notes now that I've completed the book.
 * from Figure 1-3
   * both Neo4j and OrientDB are in the Native Graph Storage/Native Graph Processing quadrant
   * additional offerings listed are *dex, Affinity 
+* 'Power of Graph Databases'
+  * Performance
+    * claim: query execution time is proportional to the size of the part of the graph traversed, not the overall graph size
+  * Flexibility
+    * claim: no need to exhaustively model the domain in detail owing to the graph model flexibility
+  * Agility
+    * claim: developing with a graph database aligns well with Agile and TDD
