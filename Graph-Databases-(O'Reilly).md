@@ -4,4 +4,4 @@ Under the Learn section of the Neo4j website a free download of _Graph Databases
 
 * (terms) _vertices_ and _edges_, or _nodes_ and _relationaships_ (p. 1)
 * the _property graph_ is the most popular variant of the graph model (p. 4)
-- kj
+** bullert
