@@ -10,7 +10,8 @@ This wiki page is meant to collect my notes now that I've completed the book.
 ### Ch1 Introduction
 
 * (terms) _vertices_ and _edges_, or _nodes_ and _relationships_ (p. 1)
-* the _property graph_ is the most popular variant of the graph model (p. 4); properties include:
+* the _property graph_ is the most popular variant of the graph model (p. 4)
+* _property graph_ properties include:
   * contains nodes and relationships
   * nodes contain properties
   * relationships are named, directed, always have a start and end node
