@@ -1,1 +1,1 @@
-Under the Learn section of the Neo4j website a free download of _ Graph Databases _ (an O'Reilly book)
+Under the Learn section of the Neo4j website a free download of _Graph Databases_ (an O'Reilly book)
