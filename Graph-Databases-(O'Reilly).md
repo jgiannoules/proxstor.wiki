@@ -84,9 +84,10 @@ In graph modeling you should identify the primary concerns to ensure underlying 
 
 Steps in a relational model are outlined. Skipped here.
 
-Steps in graph modeling
+Steps in graph modeling:
 * describe and agree upon the domain
   * text suggests whiteboard
 * now, instead of transforming into tables, enrich the domain model
-  * for each entity capture properties and relationships
+  * for each entity capture properties and connections to neighbors
   * remember, the goal is to create an accurate representation of the "_salient aspects of the domain relevant to what we are trying to achieve in that domain_"
+    * remember that context is important - we do not want a "context-free window onto reality"
