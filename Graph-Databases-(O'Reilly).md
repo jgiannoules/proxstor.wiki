@@ -20,6 +20,14 @@ This wiki page is meant to collect my notes now that I've completed the book.
   * used primarily for transactional online graph persistence
   * typically accessed in real-time
   * equivalent of OLTP
+  * full name _graph database management system_
+  * CRUD (Create, Read, Update, Delete)
+  * watch out for
+    * underlying storage
+      * _native graph storage_? - optimized for storing graphs; not on top of RDBMS
+    * processing engine
+      * _index-free adjacency_? - connected nodes physically "point" to each other
+      * _native graph processing_ - term coined in text to indicate a graph db which uses index-free adjacency
 * _graph compute engines_
   * used for offline graph analytics (batch style)
   * equivalent of OLAP
