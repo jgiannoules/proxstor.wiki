@@ -63,4 +63,11 @@ This wiki page is meant to collect my notes now that I've completed the book.
 * a graph database stores connected data as connected data, so connected in domain actually mean connections in data
 * relationships in graph result in paths, querying a graph becomes graph traversal
 * "geospatial coordinates are best modeled as graphs" (p. 22)
-  * build an R-Tree inside the graph db? 
+  * build an R-Tree inside the graph db?
+
+### Ch 3 - Data Modeling with Graphs
+
+This chapter addresses the question, "how do we model the real world in graph terms?".
+
+[Cypher](http://www.neo4j.org/learn/cypher) is the description and query language used by Neo4j. The language appears to be still evolving, however the learning resources on the Neo4j website look quite excellent. The text from this point will be using Cypher quite a bit, but in the spirit of not locking ProxStor into a single graph database solution I only learned enough Cypher to follow the book examples. Any actual use of Neo4j at this point is planned to be behind [Blueprints](https://github.com/tinkerpop/blueprints/wiki). I will attempt to preserve 'hooks' into the various workflows for execution of underlying database-specific operations. If it becomes necessary to do so I will have to revisit Cypher.
+
