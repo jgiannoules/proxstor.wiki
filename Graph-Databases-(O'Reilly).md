@@ -1,4 +1,4 @@
-The [learn](http://www.neo4j.org/learn) section of the Neo4j website [links](http://graphdatabases.com/) to a free download of _Graph Databases_ (an O'Reilly book). The book is authored by three individuals involved with Neo4j, so it is to be expected that the book includes many references to their product. Nonetheless the book was helpful to the ProxStor project by:
+The [learn](http://www.neo4j.org/learn) section of the Neo4j website [links](http://graphdatabases.com/) to a free download of _Graph Databases_ (an O'Reilly book). ISBN #9781449356262. The book is authored by three individuals involved with Neo4j, so it is to be expected that the book includes many references to their product. Nonetheless the book was helpful to the ProxStor project by:
 
 * Providing a framework for organizing the graph database space
 * Evangelizing graph databases (including explaining why relational databases don't scale in the same space)
