@@ -42,3 +42,25 @@ This wiki page is meant to collect my notes now that I've completed the book.
     * claim: no need to exhaustively model the domain in detail owing to the graph model flexibility
   * Agility
     * claim: developing with a graph database aligns well with Agile and TDD
+
+### Ch 2 - Options for Storing Connected Data
+
+* relational databases deal poorly with relationships
+  * cannot disambiguate the semantics of a relationship
+  * cannot easily quality weight, quality of relationship
+* negatives of using RDBMS
+  * large table joins
+  * sparsely populated rows
+  * null-checking logic
+  * business needs change means painful scheme change
+  * reciprocal queries tough
+    * "which customers bought this product?"
+    * "which customers bought this product who also bought that product?"
+* "We work against the grain whenever we try to model and query connectedness in a relational database." (p 14)
+* book shows examples of trying to model relationships with an aggregate store (key-value, document, column) and why it would be a poor idea (see pages 14-18)
+  * no consistency of connected data
+  * assume relationships are reflexive, which is not always true
+* a graph database stores connected data as connected data, so connected in domain actually mean connections in data
+* relationships in graph result in paths, querying a graph becomes graph traversal
+* "geospatial coordinates are best modeled as graphs" (p. 22)
+  * build an R-Tree inside the graph db? 
