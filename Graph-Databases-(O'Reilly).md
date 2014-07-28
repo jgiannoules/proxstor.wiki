@@ -110,3 +110,5 @@ Cross-Domain Models
 Labeling Nodes
 * at the time of the writing Neo4j didn't support node labels as first class members of the data model
   * typical work-around was to use a `type` or `label` property to the node
+* should be enhanced in a forthcoming release of Neo4j, but I am planning to use Blueprints
+
