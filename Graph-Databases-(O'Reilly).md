@@ -90,4 +90,18 @@ Steps in graph modeling:
 * now, instead of transforming into tables, enrich the domain model
   * for each entity capture properties and connections to neighbors
   * remember, the goal is to create an accurate representation of the "_salient aspects of the domain relevant to what we are trying to achieve in that domain_"
-    * remember that context is important - we do not want a "context-free window onto reality"
+    * remember that context is important - we do not want to model everything (a "context-free window onto reality")
+ * checking the correctness of the domain model _is_ checking the correctness of the graph model
+   * does each node have appropriate properties?
+   * is every node in the correct semantic context?
+   * create named, directed, attributed relationships between nodes
+ * no tables, no normalization, no denormalization
+
+Testing the Model
+* graphs are good at supporting continuously evolving structures, but mistakes can be made in the initial design
+* try reading the graph. does it read well?
+* consider queries to be run. adopt a _design for query_ mindset
+
+Cross-Domain Models
+* joining domains together without damage to the individual domains
+* try modeling different domains with different lines (___, _ _ _, ...)
