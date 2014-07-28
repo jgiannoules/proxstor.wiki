@@ -104,4 +104,9 @@ Testing the Model
 
 Cross-Domain Models
 * joining domains together without damage to the individual domains
-* try modeling different domains with different lines (___, _ _ _, ...)
+* try modeling different domains with different linestyles (___, _ _ _, ...)
+  * book example combined literary domain, theatrical domain, geospatial domain
+
+Labeling Nodes
+* at the time of the writing Neo4j didn't support node labels as first class members of the data model
+  * typical work-around was to use a """type""" or """label""" property to the node
