@@ -287,3 +287,26 @@ Peeking under the hood on actual implementation. Interesting, but not noteworthy
 @TODO return here for performance insight
 
 ### Ch 7 - Predictive Analysis with Graph Theory
+* Depth- and Breadth-First Search
+  * informed depth-first search
+* Dijkstra's Algorithm
+* A* Algorithm
+* Graph Theory and Predictive Modeling
+  * Triadic Closures
+    * a common observed property of social graphs where if two nodes are connected through a path involving a third node the likelihood is higher that these two nodes will become directly connected
+  * Strong Relationship
+  * Weak Relationship
+  * Structural Balance
+  * Local Bridges
+
+
+### Ch 8 - NOSQL Overview
+Not Only SQL, or No to SQL
+
+Web application data has been traditionally held inside a relational database. The data has grown more voluminous, changes more rapidly, and varies in structure than can be handled by RDBMS. NOSQL rose to address these shortcomings.
+
+_volume_: size of the stored data
+_velocity_: the rate of data change over time (values and structure)
+_variety_: degree to which data is [ir]regularly structured
+
+Large datasets in RDBMS lead to _join pain_
