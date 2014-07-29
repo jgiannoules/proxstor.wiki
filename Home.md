@@ -26,5 +26,9 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 ### Resources
 
 Helpful resources for this project:
-* [[ Helpful links ]]
-[[ Graph Databases (O'Reilly) ]]
+* Neo4j website
+* Blueprints website
+* OrientDB website
+* Jersey website
+* [[ web links ]]
+* [[ Graph Databases (O'Reilly) ]]
