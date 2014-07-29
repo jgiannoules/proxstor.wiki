@@ -303,6 +303,8 @@ Peeking under the hood on actual implementation. Interesting, but not noteworthy
 ### Ch 8 - NOSQL Overview
 Not Only SQL, or No to SQL
 
+#### Rise of NOSQL
+
 Web application data has been traditionally held inside a relational database. The data has grown more voluminous, changes more rapidly, and varies in structure than can be handled by RDBMS. NOSQL rose to address these shortcomings.
 
 _volume_: size of the stored data
@@ -310,3 +312,38 @@ _velocity_: the rate of data change over time (values and structure)
 _variety_: degree to which data is [ir]regularly structured
 
 Large datasets in RDBMS lead to _join pain_
+
+#### ACID vs. BASE
+
+Looking at consistency models used by NOSQL stores.
+
+The relational database world generally guaranteed _ACID_ transactions.
+
+* Atomic
+  * all operations in a transaction either complete or all operations are rolled back
+* Consistent
+  * the database is structurally sound after transaction marked complete
+* Isolated
+  * transactions can assume they are the only operation running in the system. no need to plan for contention.
+* Durable
+  * transactions are permanent, even in presence of failures
+
+But in the NOSQL world the requirements are loosened and immediate consistency, data freshness, and accuracy may not generally by necessary. High performance (scaling/resilience) are important however. The term _BASE_ has come from this evolving space.
+
+* Basic Availability
+  * the store works most of the time
+* Soft-state
+  * no guarantee of stores being write-consistent and replicas may not be consistent
+* Eventual consistency
+  * consistency will be achieved later
+
+Because BASE is looser than ACID the application developer must be more rigorous when considering data consistency.
+
+#### The NOSQL Quadrants
+* Document Stores
+  * stores/retrieves documents
+* Key-Value Stores
+  * think of them as large distributed hashmaps
+  * because they are oblivious to the information contained within, so filtering usually done by client
+* Column Family
+  *  
