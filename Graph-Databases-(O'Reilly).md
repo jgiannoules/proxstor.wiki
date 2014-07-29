@@ -124,5 +124,5 @@ Steps in a relational model are outlined. Skipped here.
 * changing properties (not just the values) and/or changing graph with _existing_ relationship type might be safe (might not be)
   * need representative set of queries as test
 
-### Avoiding Anti-Pattern
+#### Avoiding Anti-Patterns
 
