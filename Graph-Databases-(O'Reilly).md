@@ -7,7 +7,7 @@ The [learn](http://www.neo4j.org/learn) section of the Neo4j website [links](htt
 
 This wiki page is meant to collect my notes now that I've completed the book.
 
-# Ch 1 - Introduction
+## Ch 1 - Introduction
 
 * (terms) _vertices_ and _edges_, or _nodes_ and _relationships_
 * the _property graph_ is the most popular variant of the graph model
