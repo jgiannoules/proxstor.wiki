@@ -235,7 +235,7 @@ Optimization choices:
   * the disk drives are the slowest portion of a graph database
   * performance expressed as portion of data in object cache and filesystem cache:
 ```
-(% graph in object cache x 5000) * (% graph in filesystem cache x 500) * 20(if using SSDs)
+(% graph in object cache x 5000) * (% graph in filesystem cache x 500) * 20 (if using SSDs)
 ```
   * optimization options
     * increase object cache size
@@ -251,8 +251,7 @@ Optimization choices:
   * load planning called the trickiest part of capacity planning
   * rule of thumb:
 ```
-# concurrent reqs = (1000/avg. req. time (in mS)) * # of cores per machine * # of machines
+# concurrent reqs = (1000/avg req time (in mS)) * # of cores per machine * # of machines
 ```
-
   
 ### Ch 5 - Graphs in the Real World
