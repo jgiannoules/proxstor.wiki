@@ -124,4 +124,4 @@ orientdb {ProxStor}> select name from (select expand( in('In').in('Proximate').i
 1 item(s) found. Query executed in 0.006 sec(s).
 ```
 
-Move on to [[ orientdb representing current location ]]
+NEXT: [[ orientdb representing current location ]]
