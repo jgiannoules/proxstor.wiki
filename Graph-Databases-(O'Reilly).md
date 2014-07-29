@@ -24,7 +24,7 @@ This wiki page is meant to collect my notes now that I've completed the book.
   * CRUD (Create, Read, Update, Delete)
   * watch out for
     * underlying storage
-      * _native graph storage_? - optimized for storing graphs; not on top of RDBMS
+      * _native graph storage_? - optimized for storing graphs; not on top of a relational database
     * processing engine
       * _index-free adjacency_? - connected nodes physically "point" to each other
       * _native graph processing_ - term coined in text to indicate a graph db which uses index-free adjacency
@@ -48,7 +48,7 @@ This wiki page is meant to collect my notes now that I've completed the book.
 * relational databases deal poorly with relationships
   * cannot disambiguate the semantics of a relationship
   * cannot easily quality weight, quality of relationship
-* negatives of using RDBMS
+* negatives of using relational database
   * large table joins
   * sparsely populated rows
   * null-checking logic
@@ -117,4 +117,12 @@ Steps in a relational model are outlined. Skipped here.
 * "expressivity in and of itself is no guarantee that a particular graph is fit for purpose"
 * beware lax use of English
   * don't focus on the verb at the expense of the noun
+
+### Evolving the Domain
+* can't avoid migrations, but in a graph database they are often easier than in a relational database
+* adding _new_ kids of relationships is safe
+* changing properties (not just the values) and/or changing graph with _existing_ relationship type might be safe (might not be)
+  * need representative set of queries as test
+
+### Avoiding Anti-Pattern
 
