@@ -279,3 +279,11 @@ This chapter attempts to identify why organizations would choose a graph databas
 * TeleGraph (Authorization and Access Control)
   * highlighted decision to use fine-grained relationships over relationships with properties (2x speed-up) 
 * Global Post (Logistics)
+  * highlighted the strategy to "partition the graph" into two parts for more efficient traversals
+
+### Ch 6 - Graph Database Internals
+Peeking under the hood on actual implementation. Interesting, but not noteworthy at the moment for this purpose.
+
+@TODO return here for performance insight
+
+### Ch 7 - Predictive Analysis with Graph Theory
