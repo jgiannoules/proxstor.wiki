@@ -255,3 +255,27 @@ Optimization choices:
 ```
   
 ### Ch 5 - Graphs in the Real World
+This chapter attempts to identify why organizations would choose a graph database over another NoSQL store or a relational database.
+
+#### Why Organizations Choose Graph Databases
+* "Minutes to milliseconds" performance
+* Drastically accelerated development cycles
+* Extreme business responsiveness
+* Enterprise ready
+
+#### Common Use Cases
+* Social
+  * natural fit for relationship-centric graph database
+* Recommendations  
+* Geo
+  * see [Neo4j Spatial](http://www.neo4j.org/develop/spatial) open source library
+* Master Data Management
+  * master data is data concerning users, customers, products, suppliers, departments, geographies, sites, cost centers, and business units
+* Network and Data Center Management
+* Authorization and Access Control
+
+#### Real-World Examples
+* Talent.net (Social)
+* TeleGraph (Authorization and Access Control)
+  * highlighted decision to use fine-grained relationships over relationships with properties (2x speed-up) 
+* Global Post (Logistics)
