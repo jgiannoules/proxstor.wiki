@@ -237,5 +237,22 @@ Optimization choices:
 ```
 (% graph in object cache x 5000) * (% graph in filesystem cache x 500) * 20(if using SSDs)
 ```
+  * optimization options
+    * increase object cache size
+    * increase amount of database in filesystem cache
+    * move to SSDs or enterprise flash
+  * note that graph objects in object cache can be up to 10x their on-disk size
+  * note that most modern JVMs don't cope with heaps greater than 8GiB
+  * sometimes a smaller heap performs better by mitigating disruptive garbage collection
+* Redundancy
+  * determine how many instances of the cluster can be lost while keeping the application running
+  * a business decision which will drive the technical implementation
+* Load
+  * load planning called the trickiest part of capacity planning
+  * rule of thumb:
+```
+# concurrent reqs = (1000/avg. req. time (in mS)) * # of cores per machine * # of machines
+```
+
   
 ### Ch 5 - Graphs in the Real World
