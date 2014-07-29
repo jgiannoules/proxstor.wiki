@@ -172,3 +172,28 @@ This section describes how the graph data model can be implemented in iterative 
     * use PREV, NEXT
     * allow fast traversal of time ordered events
 * Iterative and Incremental Development
+  * develop data model incrementally, feature by feature, user story by user story, ensuring identification of relationships needed to query the graph for the application being developed
+  * this should look different than if the data model was drawn up as a first step
+  * the incremental approach should be more correct
+
+#### Application Architecture
+Several decisions need be made when planning a graph database solution. Won't elaborate too much here, but this will become more relevant when ProxStor moves from running entirely locally on my development system into a more real world deployment on a dedicated server or into a cloud platform.
+
+* Embedded vs. Server
+  * access the database through a client library, or run in a embedded mode as the server?
+* Clustering
+  * replication
+  * buffered writes
+  * global clusters (e.g. on AWS) 
+* Load Balancing
+  * separating write and read traffic
+  * cache sharding
+  * "read your own writes"
+
+#### Testing
+
+
+#### Capacity Planning
+
+
+### Ch 5 - Graphs in the Real World
