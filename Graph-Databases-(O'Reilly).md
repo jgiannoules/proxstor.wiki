@@ -104,6 +104,7 @@ Testing the Model
 
 Cross-Domain Models
 * joining domains together without damage to the individual domains
+  * and reduces instances of duplicated data
 * try modeling different domains with different linestyles (___, _ _ _, ...)
   * book example combined literary domain, theatrical domain, geospatial domain
 
@@ -112,3 +113,5 @@ Labeling Nodes
   * typical work-around was to use a `type` or `label` property to the node
 * should be enhanced in a forthcoming release of Neo4j, but I am planning to use Blueprints
 
+Common Modeling Pitfalls
+* "expressivity in and of itself is no guarantee that a particular graph is fit for purpose"
