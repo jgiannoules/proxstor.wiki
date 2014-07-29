@@ -1,5 +1,3 @@
-{:toc}
-
 The [learn](http://www.neo4j.org/learn) section of the Neo4j website [links](http://graphdatabases.com/) to a free download of _Graph Databases_ (an O'Reilly book). ISBN #9781449356262. The book is authored by three individuals involved with Neo4j, so it is to be expected that the book includes many references to their product. Nonetheless the book was helpful to the ProxStor project by:
 
 * Providing a framework for organizing the graph database space
@@ -138,10 +136,10 @@ Development can easily be done in an incremental/iterative manner including test
 #### Data Modeling
 This section describes how the graph data model can be implemented in iterative and incremental software development.
 
-* describe the model in terms of the application's needs
+* Describe the Model in Terms of the Application's Needs
   * the entities and relationships come from the _questions_ asked of the data
   * Agile user stories
-* use nodes for things; relationships to build structure
+* Nodes for Things; Relationships to Build Structure
   * nodes represent entities (things)
   * relationships
     * express connections between entities
@@ -155,15 +153,22 @@ This section describes how the graph data model can be implemented in iterative 
     * metadata such as timestamps, version information
  * modeling what should be a node as a relationship is possible, but it is a bad idea
    * how can more than just two nodes share in that data?
-* fine-grained vs. generic relationships
+* Fine-Grained vs. Generic Relationships
   * Q: DELIVERY_ADDRESS and HOME_ADDRESS, or ADDRESS{type:'delivery'} and ADDRESS{type:'home'}?
   * A: use the relationship type, not a property value
     * properties may reside separately on disk
     * relationship type facilitates rapid pruning of graph
-* model nodes as facts
+* Model Nodes as Facts
   * "when two or more domains interact for a period of time, a fact emerges"
     * this should become a separate node connected to entities involved in the fact
     * think of this as the product of the action
     * use timestamps to track start and end times (if needed)
-* represent complex value types as nodes
-  * 
+* Represent Complex Value Types as Nodes
+  * i.e. more than one field or property
+* Modeling Time
+  * can use timeline trees or linked lists
+  * timeline tree helps answer question of what events happened over a specific period of time
+  * linked lists maintain temporal relationships to events which precede/follow
+    * use PREV, NEXT
+    * allow fast traversal of time ordered events
+* Iterative and Incremental Development
