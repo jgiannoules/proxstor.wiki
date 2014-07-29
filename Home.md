@@ -23,12 +23,8 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 * [[ Property Graph (Backend) ]]
 
 
-## OrientDB
-
-[[ orientdb basic proximity schema ]]
-
 ### Resources
 
-[[ Helpful links ]]
-
+Helpful resources for this project:
+* [[ Helpful links ]]
 [[ Graph Databases (O'Reilly) ]]
