@@ -282,9 +282,29 @@ This chapter attempts to identify why organizations would choose a graph databas
   * highlighted the strategy to "partition the graph" into two parts for more efficient traversals
 
 ### Ch 6 - Graph Database Internals
-Peeking under the hood on actual implementation. Interesting, but not noteworthy at the moment for this purpose.
+Peeking under the hood on actual implementation. Interesting, but not noteworthy at the moment for this purpose. Plus chapter has a bunch of Neo4j-isms.
 
-@TODO return here for performance insight
+Perhaps return here for performance insight later.
+
+Quick notes:
+
+* Index-free adjacency leads to lower-cost "joins"
+* How data is stored on disk key to performance as well
+* Programmatic APIs
+  * this is where developers interact with graph databases
+  * Query Language
+    * imperative or declarative
+  * Kernel API
+  * Core API
+  * Traversal API
+* Nonfunctional Characteristics
+  * Transactions
+  * Recoverabilty
+  * Availability
+  * Scale
+    * capacity
+    * latency 
+    * throughput
 
 ### Ch 7 - Predictive Analysis with Graph Theory
 * Depth- and Breadth-First Search
@@ -355,3 +375,19 @@ Because BASE is looser than ACID the application developer must be more rigorous
 Document, key-value, and column are collectively referred to as _aggregate stores_. They have different storage strategies, but at a high level they tend to extract subset of data from store and pipe it through some external processing infrastructure (e.g. MapReduce). These stores are good at storing big data, but they are not good at understanding how data is connected.
 
 * Graph Databases
+  * online database management system with CRUD methods exposing a graph model
+    * Create
+    * Read
+    * Update
+    * Delete
+  * several graph models
+    * property graphs (see whole prior book) 
+    * hypergraphs
+      * generalized graph model where relationships can connect any number of nodes
+      * useful for domains with many-to-many relationships
+      * claim: in practice it is easy to miss detail when modeling
+    * triples
+      * from Semantic Web Movement
+      * triple is a _subject-predicate-object_ data structure
+      * allows capture of facts
+      * suited for analytics
