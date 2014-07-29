@@ -129,3 +129,39 @@ Steps in a relational model are outlined. Skipped here.
 * do use relationships to express semantics of how entities are related
 * don't combine data elements in an attempt to optimize queries. stay true to the domain.
 * learn to trust that the graph database will efficiently execute queries
+
+### Ch 4 - Building a Graph Database Application
+Development can easily be done in an incremental/iterative manner including test-driven
+
+#### Data Modeling
+This section describes how the graph data model can be implemented in iterative and incremental software development.
+
+* describe the model in terms of the application's needs
+  * the entities and relationships come from the _questions_ asked of the data
+  * Agile user stories
+* use nodes for things; relationships to build structure
+  * nodes represent entities (things)
+  * relationships
+    * express connections between entities
+    * create context
+  * if a bidirectional relationships the queries should ignore direction
+  * use node properties for 
+    * entity attributes
+    * metadata such as timestamps, version information
+  * use relationship properties for
+    * strength, weight, quality of relationship
+    * metadata such as timestamps, version information
+ * modeling what should be a node as a relationship is possible, but it is a bad idea
+   * how can more than just two nodes share in that data?
+* fine-grained vs. generic relationships
+  * Q: DELIVERY_ADDRESS and HOME_ADDRESS, or ADDRESS{type:'delivery'} and ADDRESS{type:'home'}?
+  * A: use the relationship type, not a property value
+    * properties may reside separately on disk
+    * relationship type facilitates rapid pruning of graph
+* model nodes as facts
+  * "when two or more domains interact for a period of time, a fact emerges"
+    * this should become a separate node connected to entities involved in the fact
+    * think of this as the product of the action
+    * use timestamps to track start and end times (if needed)
+* represent complex value types as nodes
+  * 
