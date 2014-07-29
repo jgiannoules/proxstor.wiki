@@ -191,7 +191,12 @@ Several decisions need be made when planning a graph database solution. Won't el
   * "read your own writes"
 
 #### Testing
-
+* Test-Driven Data Model Development
+  * unit tests based on small representative example graphs drawn from domain
+  * as corner cases/anomalies are discovered write a test to reproduce the condition
+  * a test should cover only one aspect of the domain
+  * consider in-memory versions of the database for the testing
+    * e.g. Neo4j's `ImpermanentGraphDatabase`
 
 #### Capacity Planning
 
