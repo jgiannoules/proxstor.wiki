@@ -225,8 +225,17 @@ Several decisions need be made when planning a graph database solution. Won't el
       * force access from disk
     * See [Neode](https://github.com/iansrobinson/neode), "A declarative fluent interface for building sample Neo4j datasets"
  
-
 #### Capacity Planning
+This chapter covers planning for production deployment of your graph database application. The better up-front work done to collect data on the expected size of the graph, performance of queries, user load, user behavior the better the hardware capacity will be.
 
-
+Optimization choices:
+* Cost
+  * optimize for cost by installing the bare minimum hardware to run
+* Performance
+  * the disk drives are the slowest portion of a graph database
+  * performance expressed as portion of data in object cache and filesystem cache:
+```
+(% graph in object cache x 5000) * (% graph in filesystem cache x 500) * 20(if using SSDs)
+```
+  
 ### Ch 5 - Graphs in the Real World
