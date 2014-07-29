@@ -197,6 +197,19 @@ Several decisions need be made when planning a graph database solution. Won't el
   * a test should cover only one aspect of the domain
   * consider in-memory versions of the database for the testing
     * e.g. Neo4j's `ImpermanentGraphDatabase`
+* Performance Testing
+  * Query performance tests
+    * these are not the same as application performance tests
+    * create suite of performance tests along with unit tests
+    * run these frequently and _record_ the results to track changes in performance
+    * consider tweaking heap size, query itself, version of the graph database itself
+    * run these tests in-process on a single thread
+      * don't simulate multiple clients yet
+      * get one client performing well first
+    * run each query multiple times picking at random the starting node
+      * force cold cache effects
+  * Application performance tests
+    * 
 
 #### Capacity Planning
 
