@@ -7,7 +7,7 @@ The [learn](http://www.neo4j.org/learn) section of the Neo4j website [links](htt
 
 This wiki page is meant to collect my notes now that I've completed the book.
 
-## Ch 1 - Introduction
+### Ch 1 - Introduction
 
 * (terms) _vertices_ and _edges_, or _nodes_ and _relationships_
 * the _property graph_ is the most popular variant of the graph model
@@ -43,7 +43,7 @@ This wiki page is meant to collect my notes now that I've completed the book.
   * Agility
     * claim: developing with a graph database aligns well with Agile and TDD
 
-## Ch 2 - Options for Storing Connected Data
+### Ch 2 - Options for Storing Connected Data
 
 * relational databases deal poorly with relationships
   * cannot disambiguate the semantics of a relationship
@@ -65,7 +65,7 @@ This wiki page is meant to collect my notes now that I've completed the book.
 * "geospatial coordinates are best modeled as graphs" (p. 22)
   * build an R-Tree inside the graph db?
 
-## Ch 3 - Data Modeling with Graphs
+### Ch 3 - Data Modeling with Graphs
 
 This chapter addresses the question, "how do we model the real world in graph terms?".
 
@@ -75,7 +75,7 @@ There exists no standard for graph query languages.
 
 In the relational data management technique first we develop a logical model of a domain, then we turn it into a physical model. The text claims this creates a dissonance between the conceptualization of the world and what is actually represented in the database. Graph databases this gap is reduced.
 
-### Nuggets:
+#### Nuggets:
 * Graph databases are "whiteboard friendly"
 * Graph models and graph queries are "two sides of the same coin"
 * We tend to describe graphs using _specification by example_
@@ -84,7 +84,7 @@ In graph modeling you should identify the primary concerns to ensure underlying 
 
 Steps in a relational model are outlined. Skipped here.
 
-### Steps in graph modeling:
+#### Steps in graph modeling:
 * describe and agree upon the domain
   * text suggests whiteboard
 * now, instead of transforming into tables, enrich the domain model
@@ -97,28 +97,28 @@ Steps in a relational model are outlined. Skipped here.
    * create named, directed, attributed relationships between nodes
  * no tables, no normalization, no denormalization
 
-### Testing the Model
+#### Testing the Model
 * graphs are good at supporting continuously evolving structures, but mistakes can be made in the initial design
 * try reading the graph. does it read well?
 * consider queries to be run. adopt a _design for query_ mindset
 
-### Cross-Domain Models
+#### Cross-Domain Models
 * joining domains together without damage to the individual domains
   * and reduces instances of duplicated data
 * try modeling different domains with different linestyles (___, _ _ _, ...)
   * book example combined literary domain, theatrical domain, geospatial domain
 
-### Labeling Nodes
+#### Labeling Nodes
 * at the time of the writing Neo4j didn't support node labels as first class members of the data model
   * typical work-around was to use a `type` or `label` property to the node
 * should be enhanced in a forthcoming release of Neo4j, but I am planning to use Blueprints
 
-### Common Modeling Pitfalls
+#### Common Modeling Pitfalls
 * "expressivity in and of itself is no guarantee that a particular graph is fit for purpose"
 * beware lax use of English
   * don't focus on the verb at the expense of the noun
 
-### Evolving the Domain
+#### Evolving the Domain
 * can't avoid migrations, but in a graph database they are often easier than in a relational database
 * adding _new_ kids of relationships is safe
 * changing properties (not just the values) and/or changing graph with _existing_ relationship type might be safe (might not be)
