@@ -235,7 +235,7 @@ Optimization choices:
   * the disk drives are the slowest portion of a graph database
   * performance expressed as portion of data in object cache and filesystem cache:
 ```
-(% graph in object cache x 5000) * (% graph in filesystem cache x 500) * 20 (if using SSDs)
+(% graph in object cache x 5000) * (% graph in filesystem cache x 500) * 20 (if SSDs)
 ```
   * optimization options
     * increase object cache size
