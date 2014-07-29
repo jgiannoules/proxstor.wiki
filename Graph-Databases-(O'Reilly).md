@@ -115,3 +115,6 @@ Labeling Nodes
 
 Common Modeling Pitfalls
 * "expressivity in and of itself is no guarantee that a particular graph is fit for purpose"
+* beware lax use of English
+  * don't focus on the verb at the expense of the noun
+
