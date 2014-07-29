@@ -342,8 +342,16 @@ Because BASE is looser than ACID the application developer must be more rigorous
 #### The NOSQL Quadrants
 * Document Stores
   * stores/retrieves documents
+  * sharding of data (for horizontal scaling) is an explicit activity
 * Key-Value Stores
+  * lineage from Amazon's Dynamo database
   * think of them as large distributed hashmaps
   * because they are oblivious to the information contained within, so filtering usually done by client
 * Column Family
-  *  
+  * modeled on Google's BigTable
+  * based on a sparsely populated table whose rows can contain arbitrary columns
+  * logically a map of maps
+
+Document, key-value, and column are collectively referred to as _aggregate stores_. They have different storage strategies, but at a high level they tend to extract subset of data from store and pipe it through some external processing infrastructure (e.g. MapReduce). These stores are good at storing big data, but they are not good at understanding how data is connected.
+
+* Graph Databases
