@@ -125,4 +125,7 @@ Steps in a relational model are outlined. Skipped here.
   * need representative set of queries as test
 
 #### Avoiding Anti-Patterns
-
+* don't use relationships to encode entities
+* do use relationships to express semantics of how entities are related
+* don't combine data elements in an attempt to optimize queries. stay true to the domain.
+* learn to trust that the graph database will efficiently execute queries
