@@ -209,7 +209,22 @@ Several decisions need be made when planning a graph database solution. Won't el
     * run each query multiple times picking at random the starting node
       * force cold cache effects
   * Application performance tests
-    * 
+    * objective is to test full application performance under representative production use scenarios
+    * should be done as part of everyday development along with feature development
+    * if necessary create a "walking skeleton" to allow test clients to exercise system
+    * criteria should be expressed in percentages instead of averages
+      * don't assume an even distribution of response times
+      * e.g. 98% of requests < 200mS
+    * keep records of performance over time for historical analysis
+  * Testing with representative data
+    * spend time creating a dataset builder
+      * include minimums, maximums, average number of relationships per node
+      * cover all relationship types
+      * cover property values ranges
+    * dataset size should exceed the object cache size
+      * force access from disk
+    * See [Neode](https://github.com/iansrobinson/neode), "A declarative fluent interface for building sample Neo4j datasets"
+ 
 
 #### Capacity Planning
 
