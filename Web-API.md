@@ -11,4 +11,4 @@ DeviceResource | /users/{userid}/devices/{devid} | GET, POST, DELETE | retrieve,
 LocationsResource | /locations | GET, POST | retrieve all locations<br> add new location
 LocationResource | /locations/{locid} | GET, PUT, DELETE | retrieve, update, delete single location
 SensorsResource| /locations/{locid}/sensors | GET, POST | retrieve all sensors<br> add new sensor
-SensorResource | /locations/{locid}sensors/{sensorId} | GET, POST, DELETE | retrieve, update, delete single sensor
+SensorResource | /locations/{locid}/sensors/{sensorId} | GET, POST, DELETE | retrieve, update, delete single sensor
