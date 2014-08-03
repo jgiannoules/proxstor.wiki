@@ -27,7 +27,7 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 
 Helpful resources for this project:
 * Neo4j website
-* Blueprints website
+* (Blueprints website)[https://github.com/tinkerpop/blueprints/wiki]
 * OrientDB website
 * Jersey website
 * [[ web links ]]
