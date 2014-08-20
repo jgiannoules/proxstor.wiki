@@ -16,14 +16,18 @@ Base URI:
 /users/{userid} | PUT   |        | application/json | update {userid} user | Done
 /users/{userid} | DELETE|        |              | delete {userid} user | Done
 
-User is an Edge in the graph. Refer to [[ User JSON ]] representation.
+User is a Vertex in the graph. Refer to [[ User JSON ]] representation.
 
 #### Knows
 
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
-/users/{userid}/knows | GET | application/json | | retrieve all users {userid} knows | Done
+/users/{userid}/knows | GET | application/json || retrieve all users {userid} knows | Done
+/users/{useridA}/knows/{useridB} | POST | |     | create a Knows relationship from useridA -> useridB | Done
+/users/{useridA}/knows/{useridB} | DELETE |     | remove Knows relationship from useridA -> useridB | Done
 
+Knows is an Edge in the graph. Today there are no properties associated with this Edge, so no associated JSON representation of the relationship. This may change in the future.
+Refer to [[ User JSON ]] for representation of Users.
 
 #### Device Actions
 
