@@ -44,6 +44,7 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 /users/{useridA}/knows/{useridB} | DELETE |    || remove Knows relationship from useridA -> useridB | Done
 
 Knows is an Edge in the graph. Today there are no properties associated with this Edge, so no associated JSON representation of the relationship. This may change in the future.
+
 Refer to [[ User ]] for representation of Users.
 
 #### Device Actions
@@ -53,4 +54,4 @@ Refer to [[ User ]] for representation of Users.
 /locations | GET, POST | retrieve all locations<br> add new location
 /locations/{locid} | GET, PUT, DELETE | retrieve, update, delete single location
 /locations/{locid}/sensors | GET, POST | retrieve all sensors<br> add new sensor
- /locations/{locid}/sensors/{sensorId} | GET, POST, DELETE | retrieve, update, delete single sensor
+/locations/{locid}/sensors/{sensorId} | GET, POST, DELETE | retrieve, update, delete single sensor
