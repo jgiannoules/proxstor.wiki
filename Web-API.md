@@ -7,7 +7,7 @@ Base URI:
 /proxstor-webapi/api/
 ```
 #### User Actions
-
++---------+-------------+--------+--------------+-------------+-------+
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
 /users    | GET         | application/json |    | retrieve all users | Done
