@@ -7,7 +7,7 @@ Base URI:
 /proxstor-webapi/api/
 ```
 #### User Actions
-+---------+-------------+--------+--------------+-------------+-------+
+
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
 /users    | GET         | application/json |    | retrieve all users | Done
@@ -15,6 +15,15 @@ Base URI:
 /users/{userid} | GET   | application/json |    | retrieve {userid} single user | Done
 /users/{userid} | PUT   |        | application/json | update {userid} user | Done
 /users/{userid} | DELETE|        |              | delete {userid} user | Done
+
+User is an Edge in the graph. Refer to [[ User JSON ]] representation.
+
+#### Knows
+
+ URI Path | HTTP Method | Accept | Content-Type | Description | Status
+----------|-------------|--------|--------------|-------------|-------
+/users/{userid}/knows | GET | application/json | | retrieve all users {userid} knows | Done
+
 
 #### Device Actions
 
