@@ -25,6 +25,8 @@ Administrative tasks happen from the base URI of
 
 #### User Actions
 
+base URI: ```/users```
+
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
 /users    | GET         | application/json |    | retrieve all users | Done
