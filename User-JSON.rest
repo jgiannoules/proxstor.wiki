@@ -11,3 +11,9 @@ public class User {
     // getters, setters, and others
 }
 ```
+
+With an example JSON representation as follows:
+
+```json
+{ "userId":"123456", "firstName":"Davy", "lastName":"Crockett", "address":"Alamo"}
+```
