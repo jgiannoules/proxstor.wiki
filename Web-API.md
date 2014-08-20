@@ -21,7 +21,7 @@ Base URI:
 /users/{userid} | PUT   |        | application/json | update {userid} user | Done
 /users/{userid} | DELETE|        |              | delete {userid} user | Done
 
-User is a Vertex in the graph. Refer to [[ User JSON ]] representation.
+User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 #### Knows Actions
 
@@ -32,7 +32,7 @@ User is a Vertex in the graph. Refer to [[ User JSON ]] representation.
 /users/{useridA}/knows/{useridB} | DELETE |    || remove Knows relationship from useridA -> useridB | Done
 
 Knows is an Edge in the graph. Today there are no properties associated with this Edge, so no associated JSON representation of the relationship. This may change in the future.
-Refer to [[ User JSON ]] for representation of Users.
+Refer to [[ User ]] for representation of Users.
 
 #### Device Actions
 
