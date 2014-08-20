@@ -3,7 +3,7 @@ The RESTful web API is written in [Jersey](http://jersey.java.net) and leverages
 ### Web Service Interface
 
  | URI Path | HTTP Method(s) | Description
----------|----------|----------------|------------
+|----------|----------------|------------
  | /users | GET, POST | retrieve all users<br> add new user
  | /users/{userid} | GET, PUT, DELETE | retrieve, update, delete single user
  | /users/{userid}/devices | GET, POST | retrieve all devices<br> add new device
