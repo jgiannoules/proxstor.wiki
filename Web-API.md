@@ -12,9 +12,9 @@ Base URI:
 ----------|-------------|--------|--------------|-------------|-------
 /users    | GET         | application/json |    | retrieve all users | Done
 /users    | POST        |        | application/json | add new user returning new userId | Done
-/users/{userid} | GET | retrieve {userid} single user [User JSON]
-/users/{userid} | PUT | update {userid} user [User JSON]
-/users/{userid} | DELETE | delete {userid} user
+/users/{userid} | GET   | retrieve {userid} single user [User JSON]
+/users/{userid} | PUT   | update {userid} user [User JSON]
+/users/{userid} | DELETE| delete {userid} user
 
 #### Device Actions
 
