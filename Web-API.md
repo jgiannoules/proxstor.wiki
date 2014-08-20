@@ -2,6 +2,8 @@ The RESTful web API is written in [Jersey](http://jersey.java.net) and leverages
 
 ### Web Service Interface
 
+#### User Actions
+
  URI Path | HTTP Method(s) | Description
 ----------|----------------|------------
  /users | GET, POST | retrieve all users<br> add new user
