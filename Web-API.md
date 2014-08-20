@@ -6,13 +6,10 @@ Base URI:
 ```
 /proxstor-webapi/api/
 ```
- URI | HTTP | Description
-     | A | B C | 
-
 #### User Actions
 
- URI Path | HTTP Method | Accept | Content-Type | Description
-----------|-------------|--------|--------------|------------
+ URI Path | HTTP Method | Accept | Content-Type | Description | Status
+----------|-------------|--------|--------------|-------------|-------
 /users    | GET | application/json | | retrieve all users
 /users | POST |  | add new user returning new userId) [JSON]
 /users/{userid} | GET | retrieve {userid} single user [User JSON]
