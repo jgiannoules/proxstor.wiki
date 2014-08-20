@@ -9,7 +9,19 @@ Base URI:
 
 #### Administrative Actions
 
-@TODO
+Administrative tasks happen from the base URI of
+```
+/admin
+```
+
+##### Database Administration
+
+ URI Path | HTTP Method | Accept | Content-Type | Description | Status
+----------|-------------|--------|--------------|-------------|-------
+/admin/graph | GET      |        |              | obtain current running Graph database instance | Done
+/admin/graph | POST     | | multipart/form-data | create new Graph database using GraphFactory | Done
+/admin/graph | POST     | | application/xml     | create new Graph database using GraphFactory | Incomplete
+/admin/graph | DELETE   |        |              | shutdown running Graph database instance | Done
 
 #### User Actions
 
