@@ -15,6 +15,9 @@ Base URI:
 /users/{userid} | GET | retrieve {userid} single user [User JSON]
 /users/{userid} | PUT | update {userid} user [User JSON]
 /users/{userid} | DELETE | delete {userid} user
+
+#### Device Actions
+
 /users/{userid}/devices | GET, POST | retrieve all devices<br> add new device
 /users/{userid}/devices/{devid} | GET, POST, DELETE | retrieve, update, delete single device
 /locations | GET, POST | retrieve all locations<br> add new location
