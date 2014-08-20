@@ -23,8 +23,8 @@ User is a Vertex in the graph. Refer to [[ User JSON ]] representation.
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
 /users/{userid}/knows | GET | application/json || retrieve all users {userid} knows | Done
-/users/{useridA}/knows/{useridB} | POST | |     | create a Knows relationship from useridA -> useridB | Done
-/users/{useridA}/knows/{useridB} | DELETE |     | remove Knows relationship from useridA -> useridB | Done
+/users/{useridA}/knows/{useridB} | POST |      || create a Knows relationship from useridA -> useridB | Done
+/users/{useridA}/knows/{useridB} | DELETE |    || remove Knows relationship from useridA -> useridB | Done
 
 Knows is an Edge in the graph. Today there are no properties associated with this Edge, so no associated JSON representation of the relationship. This may change in the future.
 Refer to [[ User JSON ]] for representation of Users.
