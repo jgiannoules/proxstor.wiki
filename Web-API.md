@@ -6,14 +6,18 @@ Base URI:
 ```
 /proxstor-webapi/api/
 ```
+ URI | HTTP | Description
+     | A | B C | 
 
 #### User Actions
 
- URI Path | HTTP Method(s) | Description
-----------|----------------|------------
-/users | GET | retrieve all users<br> add new user
-/users
-/users/{userid} | GET, PUT, DELETE | retrieve, update, delete single user
+ URI Path | HTTP Method | Accept | Content-Type | Description
+----------|-------------|--------|--------------|------------
+/users    | GET | application/json | | retrieve all users
+/users | POST |  | add new user returning new userId) [JSON]
+/users/{userid} | GET | retrieve {userid} single user [User JSON]
+/users/{userid} | PUT | update {userid} user [User JSON]
+/users/{userid} | DELETE | delete {userid} user [
 /users/{userid}/devices | GET, POST | retrieve all devices<br> add new device
 /users/{userid}/devices/{devid} | GET, POST, DELETE | retrieve, update, delete single device
 /locations | GET, POST | retrieve all locations<br> add new location
