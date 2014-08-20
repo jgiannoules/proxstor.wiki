@@ -6,6 +6,11 @@ Base URI:
 ```
 /proxstor-webapi/api/
 ```
+
+#### Administrative Actions
+
+@TODO
+
 #### User Actions
 
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
@@ -18,7 +23,7 @@ Base URI:
 
 User is a Vertex in the graph. Refer to [[ User JSON ]] representation.
 
-#### Knows
+#### Knows Actions
 
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
