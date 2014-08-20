@@ -3,7 +3,9 @@ The RESTful web API is written in [Jersey](http://jersey.java.net) and leverages
 ### Web Service Interface
 
 Base URI:
-```/proxstor-webapi/api/```
+```
+/proxstor-webapi/api/
+```
 
 #### User Actions
 
