@@ -15,5 +15,10 @@ public class User {
 With an example JSON representation as follows:
 
 ```json
-{ "userId":"123456", "firstName":"Davy", "lastName":"Crockett", "address":"Alamo"}
+{
+   "userId":"123456", 
+   "firstName":"Davy", 
+   "lastName":"Crockett", 
+   "address":"Alamo"
+}
 ```
