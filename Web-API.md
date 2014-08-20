@@ -10,11 +10,11 @@ Base URI:
 
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
-/users    | GET | application/json | | retrieve all users
-/users | POST |  | add new user returning new userId) [JSON]
+/users    | GET         | application/json |    | retrieve all users | Done
+/users    | POST        |        | application/json | add new user returning new userId | Done
 /users/{userid} | GET | retrieve {userid} single user [User JSON]
 /users/{userid} | PUT | update {userid} user [User JSON]
-/users/{userid} | DELETE | delete {userid} user [
+/users/{userid} | DELETE | delete {userid} user
 /users/{userid}/devices | GET, POST | retrieve all devices<br> add new device
 /users/{userid}/devices/{devid} | GET, POST, DELETE | retrieve, update, delete single device
 /locations | GET, POST | retrieve all locations<br> add new location
