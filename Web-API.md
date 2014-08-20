@@ -29,11 +29,11 @@ base URI: ```/users```
 
  URI Path | HTTP Method | Accept | Content-Type | Description | Status
 ----------|-------------|--------|--------------|-------------|-------
-/users    | GET         | application/json |    | retrieve all users | Done
-/users    | POST        |        | application/json | add new user returning new userId | Done
-/users/{userid} | GET   | application/json |    | retrieve {userid} single user | Done
-/users/{userid} | PUT   |        | application/json | update {userid} user | Done
-/users/{userid} | DELETE|        |              | delete {userid} user | Done
+    | GET         | application/json |    | retrieve all users | Done
+    | POST        |        | application/json | add new user returning new userId | Done
+/{userid} | GET   | application/json |    | retrieve {userid} single user | Done
+/{userid} | PUT   |        | application/json | update {userid} user | Done
+/{userid} | DELETE|        |              | delete {userid} user | Done
 
 User is a Vertex in the graph. Refer to [[ User ]] representation.
 
