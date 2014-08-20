@@ -1,4 +1,4 @@
-ProxStor User is a simple Java POJO:
+ProxStor User is a simple POJO:
 
 ```java
 @XmlRootElement
