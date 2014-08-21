@@ -4,9 +4,9 @@ ProxStor DEvice is a simple POJO
 
 ```java
 @XmlRootElement
-public class Device {
-private String devId;
-private String description;
+    public class Device {
+    private String devId;
+    private String description;
 
     ... // getters, setters, and constructors
 }
@@ -16,9 +16,7 @@ With an example JSON representation as follows:
 
 ```json
 {
-   "userId":"123456", 
-   "firstName":"Davy", 
-   "lastName":"Crockett", 
-   "address":"Alamo"
+   "devId": "1", // optional - use when updating a device
+   "description" : "Samsung Galaxy S 5.5"
 }
 ```
