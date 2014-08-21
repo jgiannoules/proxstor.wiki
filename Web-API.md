@@ -37,9 +37,9 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 #### Knows Actions
 
- URI Path | HTTP Method | Accept | Content-Type | Description | Status
-----------|-------------|--------|--------------|-------------|-------
-/users/{userid}/knows | GET | application/json || retrieve all users {userid} knows | Done
+ URI Path                        | HTTP Method | Accept | Content-Type | Description | Status
+---------------------------------|-------------|--------|--------------|-------------|-------
+/users/{userid}/knows            | GET         |  application/json || retrieve all users {userid} knows | Done
 /users/{useridA}/knows/{useridB} | POST |      || create a Knows relationship from useridA -> useridB | Done
 /users/{useridA}/knows/{useridB} | DELETE |    || remove Knows relationship from useridA -> useridB | Done
 
@@ -49,8 +49,18 @@ Refer to [[ User ]] for representation of Users.
 
 #### Device Actions
 
-/users/{userid}/devices | GET, POST | retrieve all devices<br> add new device
-/users/{userid}/devices/{devid} | GET, POST, DELETE | retrieve, update, delete single device
+ URI Path | HTTP Method | Accept | Content-Type | Description | Status
+----------|-------------|--------|--------------|-------------|-------
+/users/{userid}/devices | GET | application/json|| retrieve all {userid}'s devices | Done
+/users/{userid}/devices | POST | | application/json| add new device to {userid} | Done
+/users/{userid}/devices/{devid} | GET | application/json || retrieve single device {devid} (must belong to {userid}) | ???
+/users/{userid}/devices/{devid} | PUT | application/json || update single device {devid} | ???
+/users/{userid}/devices/{devid} | DELETE |   | | delete {userid}'s single device {devid} | ???
+/devices | 
+/devices/{devid}
+
+#### Location Actions
+
 /locations | GET, POST | retrieve all locations<br> add new location
 /locations/{locid} | GET, PUT, DELETE | retrieve, update, delete single location
 /locations/{locid}/sensors | GET, POST | retrieve all sensors<br> add new sensor
