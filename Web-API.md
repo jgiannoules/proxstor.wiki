@@ -24,14 +24,13 @@ Administrative tasks happen from the base URI of
 /admin/graph | DELETE      | Done   |        |              | shutdown running Graph database instance
 
 #### User Actions
-
- URI Path | HTTP Method | Accept | Content-Type | Description | Status
-----------|-------------|--------|--------------|-------------|-------
-/users    | GET         | application/json |    | retrieve all users | Done
-/users    | POST        |        | application/json | add new user returning new userId | Done
-/users/{userid} | GET   | application/json |    | retrieve {userid} single user | Done
-/users/{userid} | PUT   |        | application/json | update {userid} user | Done
-/users/{userid} | DELETE|        |              | delete {userid} user | Done
+ URI Path       | HTTP Method | Status | Accept | Content-Type | Description
+----------------|-------------|--------|--------|--------------|-------------
+/users          | GET         | Done   | application/json |    | retrieve all users
+/users          | POST        | Done   |    | application/json | add new user returning new userId
+/users/{userid} | GET         | Done   | application/json |    | retrieve {userid} single user
+/users/{userid} | PUT         | Done   | application/json |    | update {userid} user
+/users/{userid} | DELETE      | Done   |        |              | delete {userid} user
 
 User is a Vertex in the graph. Refer to [[ User ]] representation.
 
