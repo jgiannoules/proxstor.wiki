@@ -16,12 +16,12 @@ Administrative tasks happen from the base URI of
 
 ##### Database Administration
 
- URI Path | HTTP Method | Accept | Content-Type | Description | Status
-----------|-------------|--------|--------------|-------------|-------
-/admin/graph | GET      |        |              | obtain current running Graph database instance | Done
-/admin/graph | POST     | | multipart/form-data | create new Graph database using GraphFactory | Done
-/admin/graph | POST     | | application/xml     | create new Graph database using GraphFactory | Incomplete
-/admin/graph | DELETE   |        |              | shutdown running Graph database instance | Done
+ URI Path    | HTTP Method | Status | Accept | Content-Type | Description
+-------------|-------------|--------|--------|--------------|-------------
+/admin/graph | GET         | Done   |        |              | obtain current running Graph database instance
+/admin/graph | POST        | Done   | multipart/form-data | | create new Graph database using GraphFactory
+/admin/graph | POST        | TODO   | application/xml     | | create new Graph database using GraphFactory
+/admin/graph | DELETE      | Done   |        |              | shutdown running Graph database instance
 
 #### User Actions
 
