@@ -20,7 +20,7 @@ Administrative tasks happen from the base URI of
 -------------|-------------|--------|--------|--------------|-------------
 /admin/graph | GET         | Done   |        |              | obtain current running Graph database instance
 /admin/graph | POST        | Done   | multipart/form-data | | create new Graph database using GraphFactory
-/admin/graph | POST        | ~~TODO~~  | application/xml     | | create new Graph database using GraphFactory
+/admin/graph | POST        | _TODO_ | application/xml     | | create new Graph database using GraphFactory
 /admin/graph | DELETE      | Done   |        |              | shutdown running Graph database instance
 
 #### User Actions
@@ -36,11 +36,11 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 #### Knows Actions
 
- URI Path                        | HTTP Method | Accept | Content-Type | Description | Status
----------------------------------|-------------|--------|--------------|-------------|-------
-/users/{userid}/knows            | GET         |  application/json || retrieve all users {userid} knows | Done
-/users/{useridA}/knows/{useridB} | POST |      || create a Knows relationship from useridA -> useridB | Done
-/users/{useridA}/knows/{useridB} | DELETE |    || remove Knows relationship from useridA -> useridB | Done
+ URI Path                        | HTTP Method | Status | Accept | Content-Type | Description
+---------------------------------|-------------|--------|--------|--------------|-------------
+/users/{userid}/knows            | GET         | Done   | application/json |    | retrieve all users {userid} knows
+/users/{useridA}/knows/{useridB} | POST        | Done   |        |              | create a Knows relationship from useridA -> useridB
+/users/{useridA}/knows/{useridB} | DELETE      | Done   |        |              | remove Knows relationship from useridA -> useridB
 
 Knows is an Edge in the graph. Today there are no properties associated with this Edge, so no associated JSON representation of the relationship. This may change in the future.
 
@@ -48,15 +48,17 @@ Refer to [[ User ]] for representation of Users.
 
 #### Device Actions
 
- URI Path | HTTP Method | Accept | Content-Type | Description | Status
-----------|-------------|--------|--------------|-------------|-------
-/users/{userid}/devices | GET | application/json|| retrieve all {userid}'s devices | Done
-/users/{userid}/devices | POST | | application/json| add new device to {userid} | Done
-/users/{userid}/devices/{devid} | GET | application/json || retrieve single device {devid} (must belong to {userid}) | ???
-/users/{userid}/devices/{devid} | PUT | application/json || update single device {devid} | ???
-/users/{userid}/devices/{devid} | DELETE |   | | delete {userid}'s single device {devid} | ???
-/devices | 
-/devices/{devid}
+ URI Path                       | HTTP Method | Status | Accept | Content-Type | Description
+--------------------------------|-------------|--------|--------|--------------|-------------
+/users/{userid}/devices         | GET         | Done   | application/json |    | retrieve all {userid}'s devices
+/users/{userid}/devices         | POST        | Done   |    | application/json | add new device to {userid}
+/users/{userid}/devices/{devid} | GET         | _TODO_ | application/json |    | retrieve single device {devid} (must belong to {userid})
+/users/{userid}/devices/{devid} | PUT         | _TODO_ |    | application/json | update single device {devid}
+/users/{userid}/devices/{devid} | DELETE      | _TODO_ |    |                  | delete {userid}'s single device {devid}
+/devices                        | GET         | Done   | application/json |    | retrieve all devices system wide
+/devices/{devid}                | GET         | _TODO_ | application/json |    | retrieve specific {devid}
+
+Refer to [[ Device ]] for representation of Devices.
 
 #### Location Actions
 
