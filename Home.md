@@ -16,6 +16,8 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 
 [[ Basic Queries ]]
 
+[[ Evolution ]]
+
 ### Components
 
 * [[ Client ]]
