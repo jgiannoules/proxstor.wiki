@@ -1,15 +1,13 @@
 ProxStor DEvice is a simple POJO
 
-[User.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/device/Device.java)
+[Device.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/device/Device.java)
 
 ```java
 @XmlRootElement
-public class User {
-    public String userId;
-    public String firstName;
-    public String lastName;
-    public String address;
-    
+public class Device {
+private String devId;
+private String description;
+
     ... // getters, setters, and constructors
 }
 ```
