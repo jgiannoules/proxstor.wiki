@@ -20,7 +20,7 @@ Administrative tasks happen from the base URI of
 -------------|-------------|--------|--------|--------------|-------------
 /admin/graph | GET         | Done   |        |              | obtain current running Graph database instance
 /admin/graph | POST        | Done   | multipart/form-data | | create new Graph database using GraphFactory
-/admin/graph | POST        | _TODO_  | application/xml     | | create new Graph database using GraphFactory
+/admin/graph | POST        | ~~TODO~~  | application/xml     | | create new Graph database using GraphFactory
 /admin/graph | DELETE      | Done   |        |              | shutdown running Graph database instance
 
 #### User Actions
