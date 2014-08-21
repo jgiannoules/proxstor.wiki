@@ -17,6 +17,6 @@ With an example JSON representation as follows:
 ```json
 {
    "devId": "1",
-   "description" : "Samsung Galaxy S 5.5"
+   "description" : "Samsung Galaxy S 5"
 }
 ```
