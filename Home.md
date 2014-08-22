@@ -2,7 +2,7 @@ Welcome to the proxstor wiki!
 
 Proxstor is a tool for fast scalable proximity data storage & analysis processing.
 
-```
+```ascii
    < client >                  Android, iOS, Web, any
        |
   < cloud api >                RESTful (Jersey + Tinkerpop)
@@ -14,18 +14,17 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 ...
 ...
 
-[[ Basic Queries ]]
-
-[[ Evolution ]]
-
 ### Components
 
 * [[ Client ]]
 * [[ Web API ]]
 * [[ Property Graph (Backend) ]]
 
+### Evolving Solution
 
-[[ Development Process ]]
+* [[ Basic Queries ]]
+* [[ Evolution ]]
+* [[ Development Process ]]
 
 ### Resources
 
