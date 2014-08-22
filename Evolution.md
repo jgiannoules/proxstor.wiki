@@ -1,4 +1,4 @@
-Documenting the evolving capabilities of ProxStor framed by representative queries.
+Documenting the evolving data models and capabilities of ProxStor framed by representative queries.
 
 Note: "Bob" is userId 123
 
