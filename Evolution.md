@@ -8,6 +8,10 @@ Num | Query                               | URI Example        | Data Model
 2   | Who knows Bob?                      | /users/knows/123   | [Data Model 1](#data-model-1)
 3   | What devices does Bob have?         | /users/123/devices | [Data Model 2](#data-model-2)
 4   | Who has an iPhone 4?                | /users/devices     | [Data Model 2](#data-model-2)
+5   | Where Bob?                          | /users/123/location|
+6   | Who else is with Bob?               ||
+7   | Where has Bob been?                 ||
+8   | Where has Bob been in the last week?||
 
 #### Data Model 1
 
