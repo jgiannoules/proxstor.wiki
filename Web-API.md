@@ -41,6 +41,7 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 /users/{userid}/knows            | GET         | Done   | application/json |    | retrieve all users {userid} knows
 /users/{useridA}/knows/{useridB} | POST        | Done   |        |              | create a Knows relationship from useridA -> useridB
 /users/{useridA}/knows/{useridB} | DELETE      | Done   |        |              | remove Knows relationship from useridA -> useridB
+/users/knows/{userid}            | GET         | Done   | application/json |    | retrieve all users _who know_ {userid}
 
 Knows is an Edge in the graph. Today there are no properties associated with this Edge, so no associated JSON representation of the relationship. This may change in the future.
 
