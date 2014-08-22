@@ -10,7 +10,7 @@ Num | Query                               | URI Example        | Data Model
 3   | What devices does Bob have?         | /users/123/devices |[2.gv](https://github.com/jgiannoules/proxstor/blob/master/data_model/2.gv) / [2.png](https://raw.githubusercontent.com/jgiannoules/proxstor/master/data_model/2.png)
 4   | Who has an iPhone 4?                | /users/devices     | [2.gv](https://github.com/jgiannoules/proxstor/blob/master/data_model/2.gv) / [2.png](https://raw.githubusercontent.com/jgiannoules/proxstor/master/data_model/2.png)
 
-### Data Model 1 [datmodel1] ###
+### Data Model 1 ###
 
 [1.gv](https://github.com/jgiannoules/proxstor/blob/master/data_model/1.gv) / [1.png](https://raw.githubusercontent.com/jgiannoules/proxstor/master/data_model/1.png)
 
