@@ -17,6 +17,6 @@ Num | Query                               | URI Example        | Data Model
 
 #### Data Model 2
 
-2.gv](https://github.com/jgiannoules/proxstor/blob/master/data_model/2.gv) / [2.png](https://github.com/jgiannoules/proxstor/blob/master/data_model/2.png)
+[2.gv](https://github.com/jgiannoules/proxstor/blob/master/data_model/2.gv) / [2.png](https://github.com/jgiannoules/proxstor/blob/master/data_model/2.png)
 
 ![Data Model 2](https://raw.githubusercontent.com/jgiannoules/proxstor/master/data_model/2.png)
