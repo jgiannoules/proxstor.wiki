@@ -1,6 +1,6 @@
 Documenting the evolving data models and capabilities of ProxStor framed by representative queries.
 
-Note: "Bob" is userId 123
+Note: "Bob" has userId 123
 
 Num | Query                               | URI Example        | Data Model
 ----|-------------------------------------|--------------------|-----------
