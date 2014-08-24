@@ -17,7 +17,7 @@ All User actions relative to the URI:
 
  URI      | Method | Header                         | Description
 ----------|--------|--------------------------------|---------------------
-/         | POST   | Content-Type: application/json | add new user<br>new userid in location header
+/         | POST   | Content-Type: application/json | add new user;<br>new userid in location header
 /{userid} | GET    | Accept: application/json       | retrieve userid
 /{userid} | PUT    | Content-Type: application/json | update userid user
 /{userid} | DELETE | n/a                            | delete userid user
@@ -36,7 +36,7 @@ Thus all Device actions here are in the context of a single userid.
  URI      | Method | Header                         | Description
 ----------|--------|--------------------------------|---------------------
 /         | GET    | Accept: application/json       | retrieve all userid's devices
-/         | POST   | Content-Type: application/json | add new device to userid<br>new devid in location header
+/         | POST   | Content-Type: application/json | add new device to userid;<br>new devid in location header
 /{devid}  | GET    | Accept: application/json       | retrieve single device devid belonging to userid
 /{devid}  | PUT    | Conent-Type: application/json  | update single device devid belonging to userid
 /{devid}  | DELETE | n/a                            | delete userid's single device devid
@@ -53,7 +53,7 @@ All Location actions relative to the URI:
 
  URI      | Method | Header                         | Description
 ----------|--------|--------------------------------|---------------------
-/         | POST   | Content-Type: application/json | add new location<br>new locid in location header
+/         | POST   | Content-Type: application/json | add new location;<br>new locid in location header
 /{locid}  | GET    | Accept: application/json       | retrieve locid
 /{locid}  | PUT    | Content-Type: application/json | update locid user
 /{locid}  | DELETE | n/a                            | delete locid user
@@ -72,7 +72,7 @@ Thus all Sensor actions here are in the context of a single locid.
  URI        | Method | Header                         | Description
 ------------|--------|--------------------------------|---------------------
 /           | GET    | Accept: application/json       | retrieve all locid's sensors
-/           | POST   | Content-Type: application/json | add new senros to locid<br>new sensorid in location header
+/           | POST   | Content-Type: application/json | add new sensor to locid;<br>new sensorid in location header
 /{sensorid} | GET    | Accept: application/json       | retrieve single sensor sensorid belonging to locid
 /{sensorid} | PUT    | Conent-Type: application/json  | update single sensor sensorid belonging to locid
 /{sensorid} | DELETE | n/a                            | delete locid's single sensor sensorid
