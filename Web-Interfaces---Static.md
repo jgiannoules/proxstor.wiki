@@ -30,15 +30,20 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 ##### User Knows
 
+All User Knows actions relative to the URI:
+```
+/proxstor-webapp/api/users/{userid}/knows
+```
+
 The Knows relationship between Users is managed with:
 
 URI                       | Method | Header                      | Description
 --------------------------|--------|-----------------------------|---------------------
-/knows/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
-/knows/{s}/{user2}<br>INCOMPLETE  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
-/knows/{s}/{user2}<br>INCOMPLETE  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
-/knows/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationshipfrom userid to user2; strength ignored
-/knows/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
+/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
+/{s}/{user2}<br>INCOMPLETE  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
+/{s}/{user2}<br>INCOMPLETE  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
+/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationshipfrom userid to user2; strength ignored
+/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
 
 Knows is an Edge in the graph with a property named strength.
 
@@ -84,14 +89,19 @@ Location is a Vertex in the graph. Refer to [[ Location ]] representation.
 
 The Within relationship allows a hierarchy to be established. For example, a room is inside a building, inside a postal code, etc. 
 
+All Location Within actions relative to the URI:
+```
+/proxstor-webapp/api/locations/{locid}/within
+```
+
 The Within relationship between Locations is managed with:
 
 URI                       | Method | Header                      | Description
 --------------------------|--------|-----------------------------|---------------------
-/within/                  | GET    | Accept: application/json    | get locations within location locid
-/within/reverse           | GET    | Accept: application/json    | get locations which contain location locid
-/within/{locid2}          | POST   | n/a                         | establish that locid is within locid2
-/within/{locid2}          | DELETE | n/a                         | remove locid from within locid2
+/                  | GET    | Accept: application/json    | get locations within location locid
+/reverse           | GET    | Accept: application/json    | get locations which contain location locid
+/{locid2}          | POST   | n/a                         | establish that locid is within locid2
+/{locid2}          | DELETE | n/a                         | remove locid from within locid2
 
 Within is an Edge in the graph with no properties.
 
