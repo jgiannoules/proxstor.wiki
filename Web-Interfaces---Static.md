@@ -10,15 +10,17 @@ The static components of the Web Interface provide CRUD interfaces for:
 
 #### Users Actions
 
-All User actions are from a relative URI (from base URI) of:
-```/users/```
+All User actions relative to the URI:
+```
+/proxstor-webapp/api/users/
+```
 
- URI Path       | Method | Header | Description
+ URI    | Method | Header | Description
 ----------------|-------------|--------|-------------
-/users          | POST        | Content-Type: application/json | add new user returning new userId
-/users/{userid} | GET         | Accept: application/json | retrieve {userid} single user
-/users/{userid} | PUT         |   | update {userid} user
-/users/{userid} | DELETE      |                      | delete {userid} user
+          | POST        | Content-Type: application/json | add new user returning new userId
+{userid} | GET         | Accept: application/json | retrieve {userid} single user
+{userid} | PUT         |   | update {userid} user
+{userid} | DELETE      |                      | delete {userid} user
 
 User is a Vertex in the graph. Refer to [[ User ]] representation.
 
