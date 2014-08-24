@@ -28,7 +28,14 @@ _Static_ refers to objects and relationships which change (relatively) infrequen
 ##### Dynamic
 _Dynamic_ refers to those relationships which change frequently, the objects which are created as a result of interaction, and the flexible query capabilities of the system. This includes:
 
+* Maintaining current context on all Users (including stating _I don't know_) 
+* Handling Devices (and by inference Users) entering/leaving Locations (infered from Sensors)
+* Storing these Proximity results persistently and provinding back-end Data Model scaling to queries across a large graph
+* Answering social queries in an efficient manner
+- which of my friends is currently closest to me?
+- has anyone I know been here recently?
 
+### Components
 
 * [[ Client ]]
 * [[ Web API ]]
