@@ -46,6 +46,21 @@ Device is a Vertex in the graph. Refer to [[ Device ]] representation.
 
 #### Locations Actions
 
+All Location actions relative to the URI:
+```
+/proxstor-webapp/api/locations
+```
+
+ URI      | Method | Header                         | Description
+----------|--------|--------------------------------|---------------------
+/         | POST   | Content-Type: application/json | add new location<br>new locid in location header
+/{locid}  | GET    | Accept: application/json       | retrieve locid
+/{locid}  | PUT    | Content-Type: application/json | update locid user
+/{locid}  | DELETE |                                | delete locid user
+
+Location is a Vertex in the graph. Refer to [[ Location ]] representation.
+
+
 
 #### Sensors Actions
 
