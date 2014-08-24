@@ -4,8 +4,8 @@ The static components of the Web Interface provide CRUD interfaces for:
  * [Knows](#user-knows)
 * [Devices](#device-actions)
 * [Locations](#locations-actions)
- * Within
- * Nearby
+ * [Within](#location-within)
+ * [Nearby](#location-nearby)
 * [Sensors](#sensors-actions)
 * [Search](#search-actions)
 * [ProxStor Administration](#administrative-actions)
