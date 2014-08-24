@@ -7,6 +7,7 @@ The static components of the Web Interface provide CRUD interfaces for:
 * [Search](#search-actions)
 * [ProxStor Administration](#administrative-actions)
 
+Search actions are siloed to a specific object type (User, Devices, ...) while static component queries are formed with URI constructs. The static data returned has context assumed from the clients query. For example, querying ProxStor for all Users userId knows with a certain strength minStrength will return an array of Users without supporting metadata.
 
 #### Users Actions
 
