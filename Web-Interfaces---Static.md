@@ -1,11 +1,11 @@
 The static components of the Web Interface provide CRUD interfaces for:
 
-* [Users](#Users Actions)
-* [Devices](#Device Actions)
-* Locations
-* Sensors
-* Search
-* ProxStor Administration
+* [Users](#users-actions)
+* [Devices](#device-actions)
+* [Locations](#locations-actions)
+* [Sensors](#sensors-actions)
+* [Search](#search-actions)
+* [ProxStor Administration](#administrative-actions)
 
 #### Users Actions
 
