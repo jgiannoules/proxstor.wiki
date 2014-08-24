@@ -1,7 +1,7 @@
 The static components of the Web Interface provide CRUD interfaces for:
 
 * [Users](#users-actions)
- * [Knows](#users-knows)
+ * [Knows](#user-knows)
 * [Devices](#device-actions)
 * [Locations](#locations-actions)
 * [Sensors](#sensors-actions)
@@ -26,13 +26,16 @@ All User actions relative to the URI:
 
 User is a Vertex in the graph. Refer to [[ User ]] representation.
 
-The Knows relationship between Users is managed with
+##### User Knows
+
+The Knows relationship between Users is managed with:
 
 URI                       | Method | Header                      | Description
 --------------------------|--------|-----------------------------|---------------------
 /knows/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
 /knows/{s}/{otheruserid}  | POST, PUT | Accept: application/json | establish/update knows relationship with strength s from userid to otheruserid
-/knows/{strength}/reverse | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
+/knows/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
+
 
 #### Device Actions
 
