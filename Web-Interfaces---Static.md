@@ -1,7 +1,7 @@
 The static components of the Web Interface provide CRUD interfaces for:
 
 * [Users](#Users Actions)
-* Devices
+* [Devices](#Device Actions)
 * Locations
 * Sensors
 * Search
