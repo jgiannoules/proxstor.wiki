@@ -11,6 +11,12 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
                 
 ```
 
+Motivated by the proliferation of mobile devices and the expansion of digital fingerprints residing in fixed infrastructure I believe it will be possible to maintain a repository of location and their fingerprints. These fingerprints may include unique identifying information from a wireless access point, a Bluetooth device, Bluetooth Low Energy beacons, Near-Field Communication devices, or other emerging technologies. With these being (relatively) fixed to a location it is possible to infer the location of a mobile device based on these small observations. A database to maintain this information would potentially need to support tens of millions of locations with many times the number of fingerprints. On top of this layer would reside information on hundreds of millions of users and their devices. Each encounter with a location is stored, thus the database needs to maintain _billions_ of such encounters.
+
+ProxStor is an attempt to answer whether a Graph Relational Database can handle such a workload. The data models used for Users, Devices, Locations, Sensors, Proximities, etc. are designed to enable this evaluation, but are not necessarily as data rich as a real-world application would require.
+
+This Wiki is used to document the evolution of the projet. The main output of this effort is a report on the project and an evaluation of the feasibility of the goal. 
+
 ### Model
 
 While the refinement of ProxStor will be an evolutionary process, the immediate approach is to get the _static model_ domain functioning well enough to enable the _dynamic model_. 
