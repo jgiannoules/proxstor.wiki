@@ -37,15 +37,18 @@ _Dynamic_ refers to those relationships which change frequently, the objects whi
 * Maintaining current context on all Users (including stating _I don't know_) 
 * Handling Devices (and by inference Users) entering/leaving Locations (infered from Sensors)
 * Storing these Proximity results persistently and provinding back-end Data Model scaling to queries across a large graph
-* Answering User-centric queries in an efficient manner
+* Answering User-centric queries in an efficient manner. For example:
  * which of my friends is currently closest to me?
  * has anyone I know been here recently?
+ * who has eaten around here in the last week?
 * Enabling more expensive (including possibly offline) queries of any nature
 
 ### Components
 
-* [[ Client ]]
+The ProxStor project includes the following software components:
+
 * [[ Web API ]]
+* [[ Client ]]
 * [[ Property Graph (Backend) ]]
 
 ### Solution 
