@@ -1,5 +1,5 @@
 URI                                           | Method(s)             | Operation(s)
-------------------------------------------------------------------------------------
+----------------------------------------------|-----------------------|-------------
 /users					      | @POST			|add user
 /users/{userid}				      | @GET, @PUT, @DELETE	|get, update, delete user
 /users/{userid}/devices			      | @POST			|add device
