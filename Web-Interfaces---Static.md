@@ -7,6 +7,7 @@ The static components of the Web Interface provide CRUD interfaces for:
 * [Search](#search-actions)
 * [ProxStor Administration](#administrative-actions)
 
+
 #### Users Actions
 
  URI Path       | HTTP Method | Status | Accept | Content-Type | Description
@@ -17,6 +18,7 @@ The static components of the Web Interface provide CRUD interfaces for:
 /users/{userid} | DELETE      | Done   |        |              | delete {userid} user
 
 User is a Vertex in the graph. Refer to [[ User ]] representation.
+
 
 #### Device Actions
 
@@ -31,6 +33,13 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 /devices/{devid}                | GET         | _TODO_ | application/json |    | retrieve specific {devid}
 
 Refer to [[ Device ]] for representation of Devices. Refer to [[ User ]] for representation of Users.
+
+
+#### Locations Actions
+
+
+#### Sensors Actions
+
 
 #### Administrative Actions
 
