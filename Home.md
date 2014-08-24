@@ -47,7 +47,6 @@ _Dynamic_ refers to those relationships which change frequently, the objects whi
 
 The project includes the following software components:
 
-* The [[ Web API ]] produced as a 
 * [[ ProxStor Web Application  ]]
 * [[ ProxStor Client Interface ]]
 * [[ ProxStor Test Applications ]]
