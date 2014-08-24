@@ -3,7 +3,7 @@ URI                                           | Method(s)             | Operatio
 /users					      | @POST			|add user
 /users/{userid}				      | @GET, @PUT, @DELETE	|get, update, delete user
 /users/{userid}/devices			      | @POST			|add device
-/users/{userid}/devices/{devid}		      | @GET, @PUT, @DELETE	|get, udpate, delete device
+/users/{userid}/devices/{devid}		      | @GET, @PUT, @DELETE	|get, update, delete device
 /locations				      | @POST			|add location
 /locations/{locid}			      | @GET, @PUT, @DELETE	|get, update, delete location
 /locations/{locid}/sensors		      | @POST			|add sensor
