@@ -80,6 +80,25 @@ All Location actions relative to the URI:
 Location is a Vertex in the graph. Refer to [[ Location ]] representation.
 
 
+##### Location Within
+
+The Within relationship allows a hierarchy to be established. For example, a room is inside a building, inside a postal code, etc. 
+
+The Within relationship between Locations is managed with:
+
+URI                       | Method | Header                      | Description
+--------------------------|--------|-----------------------------|---------------------
+/within/                  | GET    | Accept: application/json    | get locations within location locid
+/within/reverse           | GET    | Accept: application/json    | get locations which contain location locid
+/within/{locid2}          | POST   | n/a                         | establish that locid is within locid2
+/within/{locid2}          | DELETE | n/a                         | remove locid from within locid2
+
+Within is an Edge in the graph with no properties.
+
+##### Location Nearby
+
+The Nearby relationship expresses that two Locations are relatively near each other. The relationship has the distance (in meters) property. 
+
 #### Sensors Actions
 
 All Sensor actions relative to the URI:
