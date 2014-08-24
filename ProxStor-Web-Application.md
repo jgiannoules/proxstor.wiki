@@ -2,7 +2,7 @@ The ProxStor Web Application is built into a [WAR](https://en.wikipedia.org/wiki
 
 ### Design
 
-The web application interfaces with the outside world in a RESTful CRUD interface. Based on these interactions, it then interacts with the back-end property graph database to fulfill the request.
+The web application interfaces with the outside world in a [REST](https://en.wikipedia.org/wiki/Representational_State_Transfer)ful [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) interface. Based on these interactions, it then interacts with the back-end property graph database to fulfill the request.
 
 #### REST Interface
 
