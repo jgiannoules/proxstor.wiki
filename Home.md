@@ -45,11 +45,13 @@ _Dynamic_ refers to those relationships which change frequently, the objects whi
 
 ### Components
 
-The ProxStor project includes the following software components:
+The project includes the following software components:
 
-* [[ Web API ]]
-* [[ Client ]]
-* [[ Property Graph (Backend) ]]
+* The [[ Web API ]] produced as a 
+* [[ ProxStor Web Application  ]]
+* [[ ProxStor Client Interface ]]
+* [[ ProxStor Test Applications ]]
+* Tuning and evaluation of [[ Property Graph (Backend) ]] solutions
 
 ### Solution 
 
