@@ -1,11 +1,28 @@
-The RESTful web API is written in [Jersey](http://jersey.java.net) and leverages the [Tinkerpop](http://www.tinkerpop.com/) project providing a (mostly) agnostic interface into the Graph Database of choice.
+The ProxStor Web Application is built into a WAR file for running in any Java EE container.
+
+### Design
+
+The web application interfaces with the outside world in a RESTful CRUD interface. Based on these interactions, it then interacts with the back-end property graph database to fulfill the request.
+
+#### REST Interface
+
+The RESTful web API is written in [Jersey](http://jersey.java.net). See below for more information on the interface.
+
+#### Graph Relational Database Interface
+
+ProxStor uses the [Tinkerpop](http://www.tinkerpop.com/) project providing a (mostly) agnostic interface into the Graph Database of choice. 
 
 ### Web Service Interface
+
+The Web Services interface can roughly be broke into static and dynamic categories. In either case all URIs are relative to the same base. 
 
 Base URI:
 ```
 /proxstor-webapi/api/
 ```
+
+* [[ Web Interfaces - Static ]]
+* [[ Web Interfaces - Dynamic ]]
 
 #### Administrative Actions
 
