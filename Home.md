@@ -21,7 +21,8 @@ _Static_ refers to objects and relationships which change (relatively) infrequen
 * Locations and their relationship to other Locations
 * Sensors* and their relationship to Locations
 
-SDSADFSADFSADF
+[*] Sensors are planned to be renamed. THey is the opposite of sensors - they are the things being _sensed_.
+
 
 * [[ Client ]]
 * [[ Web API ]]
