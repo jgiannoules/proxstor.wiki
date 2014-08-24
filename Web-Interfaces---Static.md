@@ -38,6 +38,9 @@ URI                       | Method | Header                      | Description
 /knows/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationshipfrom userid to user2; strength ignored
 /knows/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
 
+Knows is an Edge in the graph.
+
+Strength values should be a positive integer in the range [0 - 100] where 100 is the strongest relationship.
 
 #### Device Actions
 
