@@ -82,15 +82,15 @@ Sensor is a Vertex in the graph. Refer to [[ Sensor ]] representation.
 
 #### Administrative Actions
 
-Administrative tasks happen from the base URI of
+All Administrative actions relative to the URI:
 ```
-/admin
+/proxstor-webapp/api/admin
 ```
+
 ##### Graph Database Administration
 
- URI Path    | HTTP Method | Status | Accept | Content-Type | Description
--------------|-------------|--------|--------|--------------|-------------
-/admin/graph | GET         | Done   |        |              | obtain current running Graph database instance
-/admin/graph | POST        | Done   | multipart/form-data | | create new Graph database using GraphFactory
-/admin/graph | POST        | _TODO_ | application/xml     | | create new Graph database using GraphFactory
-/admin/graph | DELETE      | Done   |        |              | shutdown running Graph database instance
+  URI        | Method | Header                            | Description
+-------------|--------|-----------------------------------|---------------------
+/graph       | GET    | n/a                               | obtain current running Graph database instance
+/graph       | POST   | Content-Type: multipart/form-data | create new Graph database using GraphFactory
+/graph       | DELETE | n/a                               | shutdown running Graph database instance
