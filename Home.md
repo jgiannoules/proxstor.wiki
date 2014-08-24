@@ -13,15 +13,17 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 
 ### Components
 
+While the refinement of ProxStor will be an evolutionary process, the immediate approach is to get the _static model_ domain functioning well enough to enable the 'dynamic model'.  
+
 * [[ Client ]]
 * [[ Web API ]]
 * [[ Property Graph (Backend) ]]
 
-### Evolving Solution
+### Solution 
 
 * [[ Basic Queries ]]
 * [[ Evolution ]]
-* [[ Development Process ]]
+
 
 ### Resources
 
@@ -32,3 +34,8 @@ Helpful resources for this project:
 * Jersey website
 * [[ web links ]]
 * [[ Graph Databases (O'Reilly) ]]
+
+
+### Attic
+
+* [[ Development Process ]]
