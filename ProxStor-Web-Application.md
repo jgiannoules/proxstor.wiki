@@ -20,6 +20,8 @@ Base URI:
 * [[ Web Interfaces - Static ]]
 * [[ Web Interfaces - Dynamic ]]
 
+Or see the [[ Web API Quick Cheat Sheet ]]
+
 ### Graph Relational Database Interface
 
 ProxStor uses the [Tinkerpop](http://www.tinkerpop.com/) project providing a (mostly) agnostic interface into the Graph Database of choice. 
