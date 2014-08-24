@@ -3,12 +3,12 @@ ProxStor Location is a simple POJO
 [Location.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/location/Location.java)
 
 ```java
-    @XmlRootElement
-    public class Location {
-        public String locId;
-        public String description;
+@XmlRootElement
+public class Location {
+    public String locId;
+    public String description;
 
-        ... // getters, setters, and constructors
+    ... // getters, setters, and constructors
 }
 ```
 
