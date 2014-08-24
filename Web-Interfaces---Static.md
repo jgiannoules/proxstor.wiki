@@ -17,7 +17,7 @@ All User actions relative to the URI:
 
  URI      | Method | Header                         | Description
 ----------|--------|--------------------------------|---------------------
-/         | POST   | Content-Type: application/json | add new user<br>new userId in location header
+/         | POST   | Content-Type: application/json | add new user<br>new userid in location header
 /{userid} | GET    | Accept: application/json       | retrieve userid
 /{userid} | PUT    | Content-Type: application/json | update userid user
 /{userid} | DELETE |                                | delete userid user
@@ -27,17 +27,21 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 #### Device Actions
 
- URI Path                       | HTTP Method | Status | Accept | Content-Type | Description
---------------------------------|-------------|--------|--------|--------------|-------------
-/users/{userid}/devices         | GET         | Done   | application/json |    | retrieve all {userid}'s devices
-/users/{userid}/devices         | POST        | Done   |    | application/json | add new device to {userid}
-/users/{userid}/devices/{devid} | GET         | _TODO_ | application/json |    | retrieve single device {devid} (must belong to {userid})
-/users/{userid}/devices/{devid} | PUT         | _TODO_ |    | application/json | update single device {devid}
-/users/{userid}/devices/{devid} | DELETE      | _TODO_ |    |                  | delete {userid}'s single device {devid}
-/devices                        | GET         | Done   | application/json |    | retrieve all devices system wide
-/devices/{devid}                | GET         | _TODO_ | application/json |    | retrieve specific {devid}
+All Device actions relative to the URI:
+```
+/proxstor-webapp/api/users/{userid}/devices
+```
+Thus all Device actions here are in the context of a single userid.
 
-Refer to [[ Device ]] for representation of Devices. Refer to [[ User ]] for representation of Users.
+ URI      | Method | Header                         | Description
+----------|--------|--------------------------------|---------------------
+/         | GET    | Accept: application/json       | retrieve all userid's devices
+/         | POST   | Content-Type: application/json | add new device to userid<br>new devid in location header
+/{devid}  | GET    | Accept: application/json       | retrieve single device devid belonging to userid
+/{devid}  | PUT    | Conent-Type: application/json  | update single device devid belonging to userid
+/{devid}  | DELETE |                                | delete userid's single device devid
+
+Device is a Vertex in the graph. Refer to [[ Device ]] representation.
 
 
 #### Locations Actions
