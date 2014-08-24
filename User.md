@@ -21,6 +21,6 @@ With an example JSON representation as follows:
    "userId":"123456", 
    "firstName":"Davy", 
    "lastName":"Crockett", 
-   "address":"Alamo"
+   "email":"dcrockett@nospam.net"
 }
 ```
