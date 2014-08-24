@@ -4,7 +4,7 @@ ProxStor Device is a simple POJO
 
 ```java
 @XmlRootElement
-    public class Device {
+public class Device {
     private String devId;
     private String description;
 
