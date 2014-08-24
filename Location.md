@@ -5,10 +5,10 @@ ProxStor Location is a simple POJO
 ```java
     @XmlRootElement
     public class Location {
-    public String locId;
-    public String description;
+        public String locId;
+        public String description;
 
-    ... // getters, setters, and constructors
+        ... // getters, setters, and constructors
 }
 ```
 
