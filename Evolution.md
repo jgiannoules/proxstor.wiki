@@ -9,7 +9,7 @@ Num | Query                               | URI Example          | Data Model
 1   | Who does Bob know?                  | /users/123/knows     | [Data Model 1](#data-model-1)
 2   | Who knows Bob?                      | /users/knows/123     | [Data Model 1](#data-model-1)
 3   | What devices does Bob have?         | /users/123/devices   | [Data Model 2](#data-model-2)
-4   | Who has an iPhone 4?                | /users/devices       | [Data Model 2](#data-model-2)
+4   | Who has an iPhone 4?                | /search/devices      | [Data Model 2](#data-model-2)
 5   | List all Sensors in the Arcade      | /locations/456/      |
 6   | Bob enters Arcade                   | /user/123/sensor/789/entry |
 7   | Bob exits Arcade                    | /user/123/sensor/789/exit |
