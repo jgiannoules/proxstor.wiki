@@ -10,6 +10,9 @@ The static components of the Web Interface provide CRUD interfaces for:
 
 #### Users Actions
 
+All User actions are from a relative URI (from base URI) of:
+```/users/```
+
  URI Path       | Method | Header | Description
 ----------------|-------------|--------|-------------
 /users          | POST        | Content-Type: application/json | add new user returning new userId
