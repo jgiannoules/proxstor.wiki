@@ -15,6 +15,7 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 
 While the refinement of ProxStor will be an evolutionary process, the immediate approach is to get the _static model_ domain functioning well enough to enable the _dynamic model_. 
 
+##### Static
 _Static_ refers to objects and relationships which change (relatively) infrequently. This includes:
 
 * Users and their relationship to other Users
@@ -24,6 +25,7 @@ _Static_ refers to objects and relationships which change (relatively) infrequen
 
 <sup>*</sup>Sensors are planned to be renamed since they are actually the opposite of sensors - they are the things being _sensed_.
 
+##### Dynamic
 _Dynamic_ refers to those relationships which change frequently, the objects which are created as a result of interaction, and the flexible query capabilities of the system. This includes:
 
 
