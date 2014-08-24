@@ -32,8 +32,9 @@ _Dynamic_ refers to those relationships which change frequently, the objects whi
 * Handling Devices (and by inference Users) entering/leaving Locations (infered from Sensors)
 * Storing these Proximity results persistently and provinding back-end Data Model scaling to queries across a large graph
 * Answering User-centric queries in an efficient manner
-** which of my friends is currently closest to me?
-** has anyone I know been here recently?
+ * which of my friends is currently closest to me?
+ * has anyone I know been here recently?
+* Enabling more expensive (including possibly offline) queries of any nature
 
 ### Components
 
