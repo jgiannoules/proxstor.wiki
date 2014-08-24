@@ -9,7 +9,7 @@ URI                                           | Method(s)             | Operatio
 /locations/{locid}/sensors		      | @POST		      | add sensor
 /locations/{locid}/sensors/{sensorid}	      | @GET, @PUT, @DELETE   | get, update, delete sensor
 /users/{userid}/knows/{strength}	      | @GET                  | get known users
-/users/{userid}/knows/{strength}/{otheruserid}| @POST, @PUT           | establish/update known users
+/users/{userid}/knows/{strength}/{otheruserid}| @POST, @PUT, @DELETE  | establish, update, delete known users
 /users/{userid}/knows/{strength}/reverse      |	@GET                  | get users who know user
 /search/{users, devices, locations, sensors}  |	@POST		      | search users, devices, locations, sensors
 /admin/graph				      | @GET, @POST, @DELETE  | status, start, stop database
