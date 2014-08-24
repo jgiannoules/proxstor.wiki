@@ -16,7 +16,7 @@ All User actions relative to the URI:
 ```
 
  URI     | Method | Header                         | Description
----------|--------|--------------------------------|--------|-------------
+---------|--------|--------------------------------|---------------------
          | POST   | Content-Type: application/json | add new user returning new userId
 {userid} | GET    | Accept: application/json       | retrieve {userid} single user
 {userid} | PUT    | Content-Type: application/json | update {userid} user
