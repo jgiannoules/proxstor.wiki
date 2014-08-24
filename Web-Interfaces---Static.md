@@ -10,12 +10,12 @@ The static components of the Web Interface provide CRUD interfaces for:
 
 #### Users Actions
 
- URI Path       | HTTP Method | Status | Accept | Content-Type | Description
-----------------|-------------|--------|--------|--------------|-------------
-/users          | POST        | Done   |    | application/json | add new user returning new userId
-/users/{userid} | GET         | Done   | application/json |    | retrieve {userid} single user
-/users/{userid} | PUT         | Done   | application/json |    | update {userid} user
-/users/{userid} | DELETE      | Done   |        |              | delete {userid} user
+ URI Path       | HTTP Method | Accept | Content-Type | Description
+----------------|-------------|--------|--------------|-------------
+/users          | POST        |     | application/json | add new user returning new userId
+/users/{userid} | GET         | application/json |    | retrieve {userid} single user
+/users/{userid} | PUT         |  application/json |    | update {userid} user
+/users/{userid} | DELETE      |         |              | delete {userid} user
 
 User is a Vertex in the graph. Refer to [[ User ]] representation.
 
