@@ -1,4 +1,4 @@
-The ProxStor Web Application is built into a WAR file for running in any Java EE container.
+The ProxStor Web Application is built into a [WAR](https://en.wikipedia.org/wiki/WAR_%28Sun_file_format%29) file for running in any Java EE container.
 
 ### Design
 
