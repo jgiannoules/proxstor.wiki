@@ -9,5 +9,4 @@ URI                                           | Method(s)             | Operatio
 /locations/{locid}/sensors		      | @POST		      | add sensor
 /locations/{locid}/sensors/{sensorid}	      | @GET, @PUT, @DELETE   | get, update, delete sensor
 /search/{users, devices, locations, sensors}  |	@POST		      | search users, devices, locations, sensors
-
-/admin/graph					@GET, @POST, @DELETE	query, start, stop database
+/admin/graph				      | @GET, @POST, @DELETE  | status, start, stop database
