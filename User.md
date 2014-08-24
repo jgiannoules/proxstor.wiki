@@ -8,7 +8,7 @@ public class User {
     public String userId;
     public String firstName;
     public String lastName;
-    public String address;
+    public String email;
     
     ... // getters, setters, and constructors
 }
