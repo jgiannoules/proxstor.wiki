@@ -33,7 +33,9 @@ The Knows relationship between Users is managed with:
 URI                       | Method | Header                      | Description
 --------------------------|--------|-----------------------------|---------------------
 /knows/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
-/knows/{s}/{user2}  | POST, PUT | Accept: application/json | establish/update knows relationship with strength s from userid to user2
+/knows/{s}/{user2}  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
+/knows/{s}/{user2}  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
+/knows/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationshipfrom userid to user2; strength ignored
 /knows/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
 
 
