@@ -17,7 +17,7 @@ All User actions relative to the URI:
 
  URI     | Method | Header                         | Description
 ---------|--------|--------------------------------|---------------------
-         | POST   | Content-Type: application/json | add new user<br> returning new userId in location header
+         | POST   | Content-Type: application/json | add new user<br>new userId in location header
 {userid} | GET    | Accept: application/json       | retrieve {userid} single user
 {userid} | PUT    | Content-Type: application/json | update {userid} user
 {userid} | DELETE |                                | delete {userid} user
