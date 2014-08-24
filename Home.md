@@ -13,7 +13,13 @@ Proxstor is a tool for fast scalable proximity data storage & analysis processin
 
 ### Components
 
-While the refinement of ProxStor will be an evolutionary process, the immediate approach is to get the _static model_ domain functioning well enough to enable the 'dynamic model'.  
+While the refinement of ProxStor will be an evolutionary process, the immediate approach is to get the _static model_ domain functioning well enough to enable the _dynamic model_. 
+
+_Static_ refers to objects and relationships which change (relatively) infrequently. This includes:
+* Users and their relationship to other Users
+* Devices and their relationship to Users
+* Locations and their relationship to other Locations
+* Sensors* and their relationship to Locations
 
 * [[ Client ]]
 * [[ Web API ]]
