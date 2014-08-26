@@ -96,12 +96,16 @@ All Location Within actions relative to the URI:
 
 The Within relationship between Locations is managed with:
 
-URI                       | Method | Header                      | Description
---------------------------|--------|-----------------------------|---------------------
+URI                | Method | Header                      | Description
+-------------------|--------|-----------------------------|---------------------
 /                  | GET    | Accept: application/json    | get locations within location locid
 /reverse           | GET    | Accept: application/json    | get locations which contain location locid
 /{locid2}          | POST   | n/a                         | establish that locid is within locid2
 /{locid2}          | DELETE | n/a                         | remove locid from within locid2
+
+A couple of details to note:
+* within relationship is intended to be between n and n+1 layers of a hierarchy
+* deleting a within relationship from the middle of a hierarchy will break the connection between layers
 
 Within is an Edge in the graph with no properties.
 
