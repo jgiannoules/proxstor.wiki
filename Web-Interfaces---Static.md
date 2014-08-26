@@ -105,7 +105,7 @@ URI                | Method | Header                      | Description
 
 A couple of details to note:
 * within relationship is intended to be between n and n+1 layers of a hierarchy
-* deleting a within relationship from the middle of a hierarchy will break the connection between layers
+* deleting a within relationship from the middle of a hierarchy will break the connection between levels
 
 Within is an Edge in the graph with no properties.
 
