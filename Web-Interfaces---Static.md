@@ -126,6 +126,7 @@ URI                | Method | Header                      | Description
 /                  | GET    | Accept: application/json    | get locations within distance 
 /{locid2}          | GET    | n/a                         | tests whether locid is within distance of locid2
 /{locid2}          | POST   | n/a                         | establish that locid is distance from locid2
+/{locid2}          | PUT    | n/a                         | update distance between locid and locid2
 /{locid2}          | DELETE | n/a                         | remove nearby relationship between locid and locid2
 
 A couple of details to note:
