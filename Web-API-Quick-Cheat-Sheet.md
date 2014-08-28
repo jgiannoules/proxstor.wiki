@@ -10,6 +10,7 @@ URI                                           | Method(s)             | Operatio
 /locations/{locid}/sensors/{sensorid}	      | @GET, @PUT, @DELETE   | get, update, delete sensor
 /locations/{locid}/within/{locid2}            | @GET, @POST, @DELETE  | confirm, create, delete within
 /locations/{locid}/within                     | @GET                  | get locations locid is within
+/locations/{locid}/within/reverse             | @GET                  | get locations within locid
 /users/{userid}/knows/{strength}	      | @GET                  | get known users
 /users/{userid}/knows/{strength}/{otheruserid}| @POST, @PUT, @DELETE  | establish, update, delete known users
 /users/{userid}/knows/{strength}/reverse      |	@GET                  | get users who know user
