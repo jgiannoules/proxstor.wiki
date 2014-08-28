@@ -100,6 +100,7 @@ URI                | Method | Header                      | Description
 -------------------|--------|-----------------------------|---------------------
 /                  | GET    | Accept: application/json    | get locations within location locid
 /reverse           | GET    | Accept: application/json    | get locations which contain location locid
+/{locid2]          | GET    | n/a                         | tests whether locid is within locid2
 /{locid2}          | POST   | n/a                         | establish that locid is within locid2
 /{locid2}          | DELETE | n/a                         | remove locid from within locid2
 
