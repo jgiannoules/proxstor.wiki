@@ -11,6 +11,8 @@ URI                                           | Method(s)             | Operatio
 /locations/{locid}/within/{locid2}            | @GET, @POST, @DELETE  | confirm, create, delete within
 /locations/{locid}/within                     | @GET                  | get locations locid is within
 /locations/{locid}/within/reverse             | @GET                  | get locations within locid
+/locations/{locid}/nearby/{distance}          | @GET                  | get locations within distance
+/locations/{locid}/nearby/{distance}/{locid2} | @POST, @PUT, @DELETE, @GET | add, update, remove, test distance
 /users/{userid}/knows/{strength}	      | @GET                  | get known users
 /users/{userid}/knows/{strength}/{otheruserid}| @POST, @PUT, @DELETE  | establish, update, delete known users
 /users/{userid}/knows/{strength}/reverse      |	@GET                  | get users who know user
