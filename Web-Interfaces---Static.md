@@ -112,7 +112,27 @@ Within is an Edge in the graph with no properties.
 
 ##### Location Nearby
 
-The Nearby relationship expresses that two Locations are relatively near each other. The relationship has the distance (in meters) property. 
+The Nearby relationship expresses that two Locations are relatively near each other. The relationship has the distance (in meters) property.
+
+All Location Nearby actions relative to the URI:
+```
+/proxstor-webapp/api/locations/{locid}/nearby/{distance}/
+```
+
+The Nearby relationship between Locations is managed with:
+
+URI                | Method | Header                      | Description
+-------------------|--------|-----------------------------|---------------------
+/                  | GET    | Accept: application/json    | get locations within distance 
+/{locid2}          | GET    | n/a                         | tests whether locid is within distance of locid2
+/{locid2}          | POST   | n/a                         | establish that locid is distance from locid2
+/{locid2}          | DELETE | n/a                         | remove nearby relationship between locid and locid2
+
+A couple of details to note:
+* nearby relationship is intended to be between n and n+1 layers of a hierarchy
+* deleting a nearby relationship from the middle of a hierarchy will break the connection between levels (if used)
+
+Nearby is an Edge in the graph with a "distance" property.
 
 #### Sensors Actions
 
