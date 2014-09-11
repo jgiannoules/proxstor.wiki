@@ -1,6 +1,6 @@
 ProxStor Sensor is a simple POJO
 
-[Sensor.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/sensor/Sensor.java)
+[Sensor.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-connection/src/main/java/com/giannoules/proxstor/api/Sensor.java)
 
 ```java
 @XmlRootElement
