@@ -14,7 +14,7 @@ public class Sensor {
 }
 ```
 
-Where SensorType ([SensorType.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/sensor/SensorType.java)) is
+Where SensorType ([SensorType.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-connection/src/main/java/com/giannoules/proxstor/api/SensorType.java)) is
 
 ```java
 public enum SensorType {
