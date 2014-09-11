@@ -42,7 +42,7 @@ URI                       | Method | Header                      | Description
 /{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
 /{s}/{user2}  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
 /{s}/{user2}  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
-/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationshipfrom userid to user2; strength ignored
+/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationship from userid to user2<br> strength ignored
 /{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
 
 Knows is an Edge in the graph with a property named strength.
