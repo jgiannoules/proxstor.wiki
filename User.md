@@ -1,6 +1,6 @@
 ProxStor User is a simple POJO
 
-[User.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/user/User.java)
+[User.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-connector/src/main/java/com/giannoules/proxstor/api/User.java)
 
 ```java
 @XmlRootElement
