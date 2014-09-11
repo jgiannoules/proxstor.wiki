@@ -18,8 +18,12 @@ Where SensorType ([SensorType.java](https://github.com/jgiannoules/proxstor/blob
 
 ```java
 public enum SensorType {
-    Wifi,
-    BLE
+    NONE,
+    UNKNOWN,
+    WIFI_SSID,
+    WIFI_BSSID,
+    BT_UUID,
+    BLE_UUID,
 };
 ```
 
