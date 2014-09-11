@@ -1,6 +1,6 @@
 ProxStor Device is a simple POJO
 
-[Device.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/device/Device.java)
+[Device.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-connection/src/main/java/com/giannoules/proxstor/api/Device.java)
 
 ```java
 @XmlRootElement
