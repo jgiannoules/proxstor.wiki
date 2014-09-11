@@ -7,6 +7,10 @@ ProxStor Location is a simple POJO
 public class Location {
     public String locId;
     public String description;
+    public String address;
+    public LocationType type;
+    public long latitude;
+    public long longitude;
 
     ... // getters, setters, and constructors
 }
