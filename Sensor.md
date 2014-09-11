@@ -7,6 +7,7 @@ ProxStor Sensor is a simple POJO
 public class Sensor {
     public String description;
     public SensorType type;
+    public String typeIdentifier;
     public String sensorId;
 
     ... // getters, setters, and constructors
