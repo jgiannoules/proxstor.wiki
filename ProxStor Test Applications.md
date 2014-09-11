@@ -32,10 +32,12 @@ The Generator takes the following parameters:
 * (optional) Random seed
 
 An important aspect of the Generator is that the re-use of all command line options (including Seed) will recreate the same dataset and files for a specific revision of the proxstor-testing and proxstor-connection projects. Thus the (relatively) large data files need not be stored. Because of this performance results will reference a given data set generation with:
-
+```
 u:d:a:l:s:r-tag
+```
 
 For example:
-
+```
 1000/50/2/500/4/539015006218569:gen01
+```
 #### Dynamic Data Simulation
