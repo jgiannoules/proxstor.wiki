@@ -1,6 +1,6 @@
 ProxStor Location is a simple POJO
 
-[Location.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-webapp/src/main/java/com/giannoules/proxstor/location/Location.java)
+[Location.java](https://github.com/jgiannoules/proxstor/blob/master/src/proxstor-connection/src/main/java/com/giannoules/proxstor/api/Location.java)
 
 ```java
 @XmlRootElement
