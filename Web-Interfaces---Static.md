@@ -32,18 +32,18 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 All User Knows actions relative to the URI:
 ```
-/proxstor-webapp/api/user/{userid}/knows
+/proxstor-webapp/api/user/{userid}/knows/strength/{s}
 ```
 
 The Knows relationship between Users is managed with:
 
 URI                       | Method | Header                      | Description
 --------------------------|--------|-----------------------------|---------------------
-strength/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
-strength/{s}/{user2}  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
-strength/{s}/user/{user2}  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
-strength/{s}/user/{user2}  | DELETE | Accept: application/json | delete knows relationship from userid to user2<br> strength ignored
-strength/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
+/                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
+/user/{user2}  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
+/user/{user2}  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
+/user/{user2}  | DELETE | Accept: application/json | delete knows relationship from userid to user2<br> strength ignored
+/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
 
 Knows is an Edge in the graph with a property named strength.
 
@@ -53,7 +53,7 @@ Strength values should be a positive integer in the range [0 - 100] where 100 is
 
 All Device actions relative to the URI:
 ```
-/proxstor-webapp/api/users/{userid}/devices
+/proxstor-webapp/api/user/{userid}/device
 ```
 Thus all Device actions here are in the context of a single userid.
 
@@ -72,7 +72,7 @@ Device is a Vertex in the graph. Refer to [[ Device ]] representation.
 
 All Location actions relative to the URI:
 ```
-/proxstor-webapp/api/locations
+/proxstor-webapp/api/location
 ```
 
  URI      | Method | Header                         | Description
@@ -91,7 +91,7 @@ The Within relationship allows a hierarchy to be established. For example, a roo
 
 All Location Within actions relative to the URI:
 ```
-/proxstor-webapp/api/locations/{locid}/within
+/proxstor-webapp/api/location/{locid}/within
 ```
 
 The Within relationship between Locations is managed with:
@@ -116,7 +116,7 @@ The Nearby relationship expresses that two Locations are relatively near each ot
 
 All Location Nearby actions relative to the URI:
 ```
-/proxstor-webapp/api/locations/{locid}/nearby/{distance}/
+/proxstor-webapp/api/location/{locid}/nearby/distance/{distance}/
 ```
 
 The Nearby relationship between Locations is managed with:
