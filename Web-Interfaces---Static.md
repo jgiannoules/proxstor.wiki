@@ -16,7 +16,7 @@ Search actions are siloed to a specific object type (User, Devices, ...) while s
 
 All User actions relative to the URI:
 ```
-/proxstor-webapp/api/users
+/proxstor-webapp/api/user
 ```
 
  URI      | Method | Header                         | Description
@@ -32,18 +32,18 @@ User is a Vertex in the graph. Refer to [[ User ]] representation.
 
 All User Knows actions relative to the URI:
 ```
-/proxstor-webapp/api/users/{userid}/knows
+/proxstor-webapp/api/user/{userid}/knows
 ```
 
 The Knows relationship between Users is managed with:
 
 URI                       | Method | Header                      | Description
 --------------------------|--------|-----------------------------|---------------------
-/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
-/{s}/{user2}  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
-/{s}/{user2}  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
-/{s}/{user2}  | DELETE | Accept: application/json | delete knows relationship from userid to user2<br> strength ignored
-/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
+strength/{s}                | GET    | Accept: application/json    | get users userid knows with min strength s (0 for all)
+strength/{s}/{user2}  | POST | Accept: application/json | establish knows relationship with strength s from userid to user2
+strength/{s}/user/{user2}  | PUT | Accept: application/json | update knows relationship with strength s from userid to user2
+strength/{s}/user/{user2}  | DELETE | Accept: application/json | delete knows relationship from userid to user2<br> strength ignored
+strength/{s}/reverse        | GET    | Accept: application/json    | get users who know userid with min strength s (0 for all)
 
 Knows is an Edge in the graph with a property named strength.
 
