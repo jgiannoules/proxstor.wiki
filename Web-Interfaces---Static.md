@@ -139,7 +139,7 @@ Nearby is an Edge in the graph with a "distance" property.
 
 All Sensor actions relative to the URI:
 ```
-/proxstor-webapp/api/locations/{locid}/sensors
+/proxstor-webapp/api/location/{locid}/sensor
 ```
 Thus all Sensor actions here are in the context of a single locid.
 
