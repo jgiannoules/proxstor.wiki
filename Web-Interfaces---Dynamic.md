@@ -1,6 +1,6 @@
 The dynamic components of the Web Interface provide the following operations:
 
-* [Sense/Unsense](#sense-unsense-actions) a sensor or environmental artifact
+* [Sense/Unsense](#senseunsense-actions) a sensor or environmental artifact
 * Check into/out-of a location
 * Query (TBD)
 
