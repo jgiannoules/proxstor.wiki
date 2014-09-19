@@ -15,21 +15,24 @@ All sense related actions are relative to the URI:
 
 URI | Method | Header | Description
 ----|--------|--------|------------
-/   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected<br>If valid, returns Locality instance
-/   | DELETE | Content-Type: application/json | report a sensor or environmental no longer detected
+/   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected by {devid}<br>If valid, returns Locality instance
+/   | DELETE | Content-Type: application/json | report a sensor or environmental no longer detected by {devid}
 
 Here a device (devid) reports detecting a sensor or environmental artifact. The device is used by a User, and the sensor is in a Location. ProxStor will create a Locality instance associated with the User referencing the Location.
+
+See Sensor
+See Locality
 
 #### Checkin/Checkout Actions
 
 All sense related actions are relative to the URI:
 ````
-/proxstor-webapp/api/sense/device/{devid}
+/proxstor-webapp/api/checkin/user/{userid}/location/{locid}
 ````
 
 URI | Method | Header | Description
 ----|--------|--------|------------
-/   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected<br>If valid, returns Locality instance
-/   | DELETE | Content-Type: application/json | report a sensor or environmental no longer detected
+/   | POST   | Accept: application/json | report a user {userid} as being in location {locid}<br>If valid, returns Locality instance
+/   | DELETE |  | report that user {userid} no longer in location {locid}
 
-Here a device (devid) reports detecting a sensor or environmental artifact. The device is used by a User, and the sensor is in a Location. ProxStor will create a Locality instance associated with the User referencing the Location.
+Here a User (userid) reports being in Location {locid}. The request is taken literally. ProxStor will create a Locality instance associated with the User referencing the Location.
