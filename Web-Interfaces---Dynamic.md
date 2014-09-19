@@ -14,7 +14,7 @@ All sense related actions are relative to the URI:
 ````
 
 URI | Method | Header | Description
------------------------------------
+----|--------|--------|------------
 /   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected<br>If valid, returns Locality instance
 /   | DELETE | Content-Type: application/json | report a sensor or environmental no longer detected
 
