@@ -1,7 +1,7 @@
 The dynamic components of the Web Interface provide the following operations:
 
-* [Device Check-in](#device-checkin-actions) reporting a sensor or environmental artifact
-* [User Check-in](#user-checkin-actions) to a location
+* [Device Check-in](#device-check-in-actions) reporting a sensor or environmental artifact
+* [User Check-in](#user-check-in-actions) to a location
 * [Locality] (#locality)
 * Query (TBD)
 
