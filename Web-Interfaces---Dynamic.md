@@ -18,7 +18,8 @@ URI | Method | Header | Description
 ----|--------|--------|------------
 /   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected by {devid}<br>If valid, returns Locality instance
 /   | DELETE | Content-Type: application/json | report a sensor or environmental no longer detected by {devid}
-
+/sensor/{sensorid} | POST | | Shortcut for device to report sensing {sensorid}
+/sensor/{sensorid} | DELETE | | Shortcut for device to report no longer sensing {sensorid}
 Here a device (devid) reports detecting a sensor or environmental artifact. The device is used by a User, and the sensor is in a Location. ProxStor will create a Locality instance associated with the User referencing the Location.
 
 See Sensor
