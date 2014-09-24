@@ -47,7 +47,7 @@ Manipulating a Locality is not very useful by itself (that's what checkin is for
 
 This is arguably a _static_ interface, but it is being lumped into the Dynamic interfaces.
 
-All User related check-in are relative to the URI:
+All Locality related operations are relative to the URI:
 ````
 /proxstor-webapp/api/locality
 ````
