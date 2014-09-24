@@ -29,13 +29,14 @@ See Locality
 
 All User related check-in are relative to the URI:
 ````
-/proxstor-webapp/api/checkin/user/{userid}/location/{locid}
+/proxstor-webapp/api/checkin/user/{userid}
 ````
 
 URI | Method | Header | Description
 ----|--------|--------|------------
-/   | POST   | Accept: application/json | report a user {userid} as being in location {locid}<br>If valid, returns Locality instance
-/   | DELETE |  | report that user {userid} no longer in location {locid}
+/   | GET    | Accept: application-json | get {userid}'s current Locality
+/location/{locid}/   | POST   | Accept: application/json | report a user {userid} as being in location {locid}<br>If valid, returns Locality instance
+/location/{locid}/   | DELETE |  | report that user {userid} no longer in location {locid}
 
 Here a User (userid) reports being in Location {locid}. The request is taken literally. ProxStor will create a Locality instance associated with the User referencing the Location.
 
