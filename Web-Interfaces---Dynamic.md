@@ -45,6 +45,8 @@ A Locality represents the bringing together of a device and a sensor (or a user 
 
 Manipulating a Locality is not very useful by itself (that's what checkin is for). These operations are provided mainly for development and testing purposes.
 
+This is arguably a _static_ interface, but it is being lumped into the Dynamic interfaces.
+
 All User related check-in are relative to the URI:
 ````
 /proxstor-webapp/api/locality
