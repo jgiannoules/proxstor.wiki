@@ -1,6 +1,6 @@
 # Basic Queries
 
-
+## "Where" Queries
 
 * Where is Bob?
 ```
