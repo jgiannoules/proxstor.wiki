@@ -4,7 +4,7 @@
 
 * Where is Bob?
 ```
-/checkin/user/{bob_id}
+  * /checkin/user/{bob_id}
 ```
 * What is Lucy's movement (Locality) history?
 ```
