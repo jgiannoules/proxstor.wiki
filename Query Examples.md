@@ -1,4 +1,6 @@
-### Basic Queries
+### Query Examples
+
+This page contains some example queries supported by ProxStor.
 
 #### "Where" Queries
 
