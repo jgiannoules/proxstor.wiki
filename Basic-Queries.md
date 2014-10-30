@@ -3,14 +3,25 @@
 #### "Where" Queries
 
 * Where is Bob?
-  ```
-  /checkin/user/{bob_id}
-  ```
-* What is Lucy's movement (Locality) history?
+```
+/checkin/user/{bob_id}
+```
+* What is Lucy's movement history?
 ```
 /locality/user/{lucy_id}
 ```
 * Where were my friends last night?  [NOT FITTING IN]
+```
+for each friend:
+ /query/locality
+
+{
+    userid: {my_id}
+    strength: {friend_strength}
+    start: {datetime_evening_start}
+    end: {datetime_evening_end}
+}
+```
 * Where are my close friends right now?
 * Where are Sally's friends?
 * Where does Lucy typically go on Saturday night?
@@ -19,7 +30,7 @@
 
 * Who else is here (where I am)? [WIP]
 ```
-/query
+/query/user
 
 {
     userid: {my_id}
@@ -31,7 +42,7 @@
 ```
 * Who is at Starbucks?
 ```
-/query
+/query/user
 
 {
     userid: {my_id}
