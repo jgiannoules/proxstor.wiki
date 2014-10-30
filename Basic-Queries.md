@@ -1,6 +1,6 @@
-# Basic Queries
+### Basic Queries
 
-## "Where" Queries
+#### "Where" Queries
 
 * Where is Bob?
 ```
@@ -10,6 +10,9 @@
 ```
 /locality/user/{lucy_id}
 ```
+
+#### "Who" Queries
+
 * Who else is here (where I am)? [WIP]
 ```
 /query
