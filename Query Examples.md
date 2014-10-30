@@ -21,6 +21,15 @@ This page contains some example queries supported by ProxStor.
     strength: {close_friend_strength}
 }
 ```
+* Where are Sally's friends?
+```
+/query/locality
+
+{
+    userid: {sally_id}
+    strength: {sally_friend_strength}
+}
+```
 * Where were my friends last night?
 ```
 /query/locality
@@ -30,16 +39,6 @@ This page contains some example queries supported by ProxStor.
     strength: {friend_strength}
     start: {datetime_evening_start}
     end: {datetime_evening_end}
-}
-```
-
-* Where are Sally's friends?
-```
-/query/locality
-
-{
-    userid: {sally_id}
-    strength: {sally_friend_strength}
 }
 ```
 * Where does Lucy typically go on Saturday night?
