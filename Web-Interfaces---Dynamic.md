@@ -35,7 +35,7 @@ All User related check-in are relative to the URI:
 URI | Method | Header | Description
 ----|--------|--------|------------
 /   | GET    | Accept: application-json | get {userid}'s current Locality
-/location/{locid}/   | POST   | Accept: application/json | report a user {userid} as being in location {locid}<br>If valid, returns Locality instance
+/location/{locid}/   | POST   | Accept: application/json | report a user {userid} as being in location {locid}<br><br>If valid, returns Locality instance
 /location/{locid}/   | DELETE |  | report that user {userid} no longer in location {locid}
 
 Here a User (userid) reports being in Location {locid}. The request is taken literally. ProxStor will create a Locality instance associated with the User referencing the Location.
@@ -55,7 +55,7 @@ All Locality related operations are relative to the URI:
 
 URI | Method | Header | Description
 ----|--------|--------|------------
-/   | POST   | Content-Type: application/json<br>Accept: application/json | add new Locality<br>If valid, returns Locality instance
+/   | POST   | Content-Type: application/json<br>Accept: application/json | add new Locality<br><br>If valid, returns Locality instance
 /{localityid} | GET | Accept: application/json | retrieve {locationid} Locality
 /{localityid} | PUT | Content-Type: application/json | Update {localityid} Locality
 /{localityid} | DELETE |  | remove Locality {localityid} from the database
