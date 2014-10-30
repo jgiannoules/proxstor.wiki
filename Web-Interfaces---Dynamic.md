@@ -59,4 +59,4 @@ URI | Method | Header | Description
 /{localityid} | GET | Accept: application/json | retrieve {locationid} Locality
 /{localityid} | PUT | Content-Type: application/json | Update {localityid} Locality
 /{localityid} | DELETE |  | remove Locality {localityid} from the database
-/user/{userid} | GET | Acceppt: application/json | retrieve {userid} User's Locality history (max 1024)
+/user/{userid} | GET | Accept: application/json | retrieve {userid} User's Locality history (max 1024)
