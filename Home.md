@@ -54,7 +54,7 @@ The project includes the following software components:
 
 ### Solution 
 
-* [[ Basic Queries ]]
+* [[ Query Examples ]]
 * [[ Evolution ]]
 
 
