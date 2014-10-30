@@ -1,5 +1,7 @@
 # Basic Queries
 
+
+
 * Where is Bob?
 ```
 /checkin/user/{bob_id}
@@ -21,8 +23,17 @@
 /checkin/user/<my_id>/knows/strength/{friend_strength}
 ```
 * Who is at Starbucks?
-* Where were my friends last night?
+```
+/query
+
+{
+    userid: {my_id}
+    locationid: {starbucks_id}    
+}
+```
+* Where were my friends last night?  [NOT FITTING IN]
 * Where are my close friends right now?
+
 * Where are Sally's friends?
 * Where does Lucy typically go on Saturday night?
 * 
