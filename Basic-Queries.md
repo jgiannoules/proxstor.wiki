@@ -10,6 +10,10 @@
 ```
 /locality/user/{lucy_id}
 ```
+* Where were my friends last night?  [NOT FITTING IN]
+* Where are my close friends right now?
+* Where are Sally's friends?
+* Where does Lucy typically go on Saturday night?
 
 #### "Who" Queries
 
@@ -34,9 +38,3 @@
     locationid: {starbucks_id}    
 }
 ```
-* Where were my friends last night?  [NOT FITTING IN]
-* Where are my close friends right now?
-
-* Where are Sally's friends?
-* Where does Lucy typically go on Saturday night?
-* 
