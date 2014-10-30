@@ -3,7 +3,7 @@ The dynamic components of the Web Interface provide the following operations:
 * [Device Check-in](#device-check-in-actions) reporting a sensor or environmental artifact
 * [User Check-in](#user-check-in-actions) to a location
 * [Locality] (#locality-actions)
-* Query (TBD)
+* [Query] (#query-actions)
 
 [Un]sensing a sensor or environmental is a data push operation from client to the web interface. In this operation a partial Sensor object is POST-ed specifying either the sensor type/value or the sensor id (if the client knows the id from a sensor search query). ProxStor will determine from this partial information whether the sensed values are valid and infer the device's location. Checking into/out of a location implies the user his/herself is specifying a location. ProxStor will check for location validity, but this is a direct specification not an inference.
 
@@ -60,3 +60,14 @@ URI | Method | Header | Description
 /{localityid} | PUT | Content-Type: application/json | Update {localityid} Locality
 /{localityid} | DELETE |  | remove Locality {localityid} from the database
 /user/{userid} | GET | Accept: application/json | retrieve {userid} User's Locality history (max 1024)
+
+#### Query Actions
+
+ProxStor dynamic data queries come in two forms:
+
+1. Quick fixed-format for the most common queries
+2. Two-phase complex queries
+
+### Fixed Format
+
+### Complex Queries
