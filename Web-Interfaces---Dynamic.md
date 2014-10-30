@@ -72,4 +72,4 @@ ProxStor dynamic data queries come in two forms:
 
 ##### Fixed Format
 
-##### Complex Queries
+##### Complex
