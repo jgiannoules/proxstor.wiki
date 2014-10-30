@@ -15,7 +15,7 @@ This page contains some example queries supported by ProxStor.
 * Where were my friends last night?
 ```
 /query/locality
-
+@POST
 {
     userid: {my_id}
     strength: {friend_strength}
