@@ -21,6 +21,7 @@ This page contains some example queries supported by ProxStor.
     start: {datetime_friday_start}
     end: {datetime_friday_end}
 }
+```
 * Where are my close friends?
 ```
 /query/locality/knows
