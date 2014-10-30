@@ -73,3 +73,5 @@ ProxStor dynamic data queries come in two forms:
 ##### Fixed Format
 
 ##### Complex
+
+Complex queries involve two phases. In the first phase the client submits the query and receives in return a query id. After an acceptable interval the client queries ProxStor for the results matching the returned query id. If the query is completed, ProxStor will return the results and drop it from memory. If the query is in progress ProxStor will return status indicating such.
