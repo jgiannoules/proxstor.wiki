@@ -4,6 +4,8 @@ The dynamic components of the Web Interface provide the following operations:
 * [User Check-in](#user-check-in-actions) to a location
 * [Locality] (#locality-actions)
 * [Query] (#query-actions)
+  * [Fixed Format] (#fixed-format)
+  * [Complex] (#complex)
 
 [Un]sensing a sensor or environmental is a data push operation from client to the web interface. In this operation a partial Sensor object is POST-ed specifying either the sensor type/value or the sensor id (if the client knows the id from a sensor search query). ProxStor will determine from this partial information whether the sensed values are valid and infer the device's location. Checking into/out of a location implies the user his/herself is specifying a location. ProxStor will check for location validity, but this is a direct specification not an inference.
 
@@ -68,6 +70,6 @@ ProxStor dynamic data queries come in two forms:
 1. Quick fixed-format for the most common queries
 2. Two-phase complex queries
 
-### Fixed Format
+##### Fixed Format
 
-### Complex Queries
+##### Complex Queries
