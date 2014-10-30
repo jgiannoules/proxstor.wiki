@@ -16,7 +16,7 @@ All Device check-in actions are relative to the URI:
 
 URI | Method | Header | Description
 ----|--------|--------|------------
-/   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected by {devid}<br>If valid, returns Locality instance
+/   | POST   | Content-Type: application/json<br>Accept: application/json | report a sensor or environmental detected by {devid}<br><br>If valid, returns Locality instance
 /   | DELETE | Content-Type: application/json | report a sensor or environmental no longer detected by {devid}
 /{sensorid} | POST | | Shortcut for device to report sensing {sensorid}
 /{sensorid} | DELETE | | Shortcut for device to report no longer sensing {sensorid}
