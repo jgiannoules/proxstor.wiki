@@ -2,14 +2,23 @@
 
 * Where is Bob?
 ```
-/proxstor-webapp/api/checkin/user/{bob_id}
+/checkin/user/{bob_id}
 ```
-* What is Lucy's movement history?
+* What is Lucy's movement (Locality) history?
 ```
-/proxstor-webapp/api/locality//user/{lucy_id}
+/locality/user/{lucy_id}
 ```
-* Who else is here (where I am)?
-  - /query/user/{me}/
+* Who else is here (where I am)? [WIP]
+```
+/query
+{
+    userid: {my_id}
+}
+```
+* Which of my friends are here with me? [WIP]
+```
+/checkin/user/<my_id>/knows/strength/{friend_strength}
+```
 * Who is at Starbucks?
 * Where were my friends last night?
 * Where are my close friends right now?
