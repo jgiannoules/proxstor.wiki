@@ -12,8 +12,7 @@
 ```
 * Where were my friends last night?  [NOT FITTING IN]
 ```
-for each friend:
- /query/locality
+/query/locality
 
 {
     userid: {my_id}
@@ -23,7 +22,23 @@ for each friend:
 }
 ```
 * Where are my close friends right now?
+```
+/query/locality
+
+{
+    userid: {my_id}
+    strength: {close_friend_strength}
+}
+```
 * Where are Sally's friends?
+```
+/query/locality
+
+{
+    userid: {sally_id}
+    strength: {sally_friend_strength}
+}
+```
 * Where does Lucy typically go on Saturday night?
 
 #### "Who" Queries
