@@ -12,7 +12,7 @@ This page contains some example queries supported by ProxStor.
 ```
 /locality/user/{lucy_id}
 ```
-* Where were my friends last night?  [NOT FITTING IN]
+* Where were my friends last night?
 ```
 /query/locality
 
