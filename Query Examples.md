@@ -60,7 +60,7 @@ Simply emphasize that the id is important here, not that it is the submitters id
 ```
 ##### Where were my friends last night?
 ```
-/query/locality/knows
+/query
 
 {
     userId: {my_id}
