@@ -47,7 +47,7 @@ URI                       | Method | Header                      | Description
 
 Knows is an Edge in the graph with a property named strength.
 
-Strength values should be a positive integer in the range [0 - 100] where 100 is the strongest relationship.
+Strength values should be a positive integer in the range [1 - 100] where 100 is the strongest relationship.
 
 #### Device Actions
 
