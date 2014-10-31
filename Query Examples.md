@@ -74,25 +74,25 @@ Simply emphasize that the id is important here, not that it is the submitters id
 
 All these queries answer questions central to "who".
 
-##### Who else is here (where I am)?
+##### Who do I know here?
 
-ProxStor only exposes information on another user if an established "knows" relationship exists. In this case you may ask for 'everyone here whom I know', but not 'all individuals here regardless of my knows relationship to them'.
 ```
 /query
 
 {
     userId: {my_id}
-    strength: {strength}
+    strength: {strength_nonzero}
 }
 ```
 ##### Who is at Starbucks?
+Find everyone, regardless of whether you know them, who is at Starbuck's. To find the correct locationId use the /search URI to find the specific location matching your criteria.
 ```
 /query
 
 {
     userId: {my_id}
-    strength: {strength}
-    locationiId: {starbucks_id}    
+    strength: 0
+    locationiId: {starbucks_id}
 }
 ```
 
@@ -103,7 +103,7 @@ This is a form of the 'who is here' query, but in this query specify a dateStart
 
 {
     userId: {my_id}
-    strength: {strength}
+    strength: {strength} (0 for all, regardless of knows relationship)
     dateStart: {date_recent}
 }
 ```
