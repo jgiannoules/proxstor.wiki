@@ -107,3 +107,10 @@ This is a form of the 'who is here' query, but in this query specify a dateStart
     dateStart: {date_recent}
 }
 ```
+##### Which of Bob's friends are in Austin?
+
+
+##### Who are my 10 closest friends (by distance)?
+
+
+##### Where do my friends go on Wednesdays?
