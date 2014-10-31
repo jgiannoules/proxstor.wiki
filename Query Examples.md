@@ -72,7 +72,7 @@ Simply emphasize that the id is important here, not that it is the submitters id
 
 #### "Who" Queries
 
-All these queries answer questions central to "who".
+All these queries answer questions central to "who" is somewhere.
 
 ##### Who do I know here?
 
