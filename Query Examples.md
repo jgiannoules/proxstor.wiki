@@ -2,9 +2,11 @@
 
 This page contains some example queries supported by ProxStor.
 
+All these queries return a Locality {,list}. The returned Locality indicates the Locality represents a check-in which matches the criteria.
+
 #### "Where" Queries
 
-All these queries return a Locality {,list}. The returned Locality indicates the Locality represents a check-in which matches the criteria.
+Although all queries return Locality lists, these queries answer questions central to "where" someone is located.
 
 ##### Where is Bob?
 Here the /checkin URI is used to obtain the active (if any) Locality for Bob.
@@ -46,9 +48,9 @@ Here the complex query interface for locality is used. The query itself contains
 }
 ```
 ##### Where are Sally's friends?
-```
-Simply emphasize that the id is important here, not that it is the submitters id.
 
+Simply emphasize that the id is important here, not that it is the submitters id.
+````
 /query
 
 {
@@ -71,26 +73,26 @@ Simply emphasize that the id is important here, not that it is the submitters id
 
 #### "Who" Queries
 
-All these queries return Locality
+All these queries answer questions central to "who".
 
-##### Who else is here (where I am)? [WIP]
+##### Who else is here (where I am)?
+
+ProxStor only exposes information on another user if an established "knows" relationship exists. In this case you may ask for 'everyone here whom I know', but not 'all individuals here regardless of my knows relationship to them'.
 ```
 /query/user
 
 {
-    userid: {my_id}
+    userId: {my_id}
+    strength: {strength}
 }
-```
-##### Which of my friends are here with me? [WIP]
-```
-/checkin/user/<my_id>/knows/strength/{friend_strength}
 ```
 ##### Who is at Starbucks?
 ```
 /query/user
 
 {
-    userid: {my_id}
-    locationid: {starbucks_id}    
+    userId: {my_id}
+    strength: {strength}
+    locationiId: {starbucks_id}    
 }
 ```
