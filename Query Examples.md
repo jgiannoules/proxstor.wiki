@@ -11,6 +11,13 @@ Here the /checkin URI is used to obtain the active (if any) Locality for Bob.
 ```
 /checkin/user/{bob_id}
 ```
+The full /query version would look like:
+```
+/query
+
+{
+    userid: {bob_id}
+}
 
 ##### What is Lucy's movement history?
 Here the /locality URI is used to obtain the Locality history of Lucy. Note that the returned list does not including current location and is currently capped at 1024 entries.
