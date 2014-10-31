@@ -78,7 +78,7 @@ All these queries answer questions central to "who".
 
 ProxStor only exposes information on another user if an established "knows" relationship exists. In this case you may ask for 'everyone here whom I know', but not 'all individuals here regardless of my knows relationship to them'.
 ```
-/query/user
+/query
 
 {
     userId: {my_id}
@@ -87,7 +87,7 @@ ProxStor only exposes information on another user if an established "knows" rela
 ```
 ##### Who is at Starbucks?
 ```
-/query/user
+/query
 
 {
     userId: {my_id}
@@ -99,7 +99,7 @@ ProxStor only exposes information on another user if an established "knows" rela
 ##### Who has been here recently?
 This is a form of the 'who is here' query, but in this query specify a dateStart of "recent". Do not specify a dateEnd and ProxStor will interpret this as an query from dateStart through current and return all individuals of greater than or equal knows strength who were checked in during the interval [dateStart, current).
 ```
-/query/user
+/query
 
 {
     userId: {my_id}
