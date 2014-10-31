@@ -22,7 +22,7 @@ The full /query version would look like the below.
 }
 ```
 ##### What is Lucy's movement history?
-Here the /locality URI is used to obtain the Locality history of Lucy. Note that the returned list does not including current location and is currently capped at 1024 entries.
+Here the /locality URI is used to obtain the Locality history of Lucy. Note that the returned list does not include the current location and the results are currently limited to 1024 entries.
 ```
 /locality/user/{lucy_id}
 ```
