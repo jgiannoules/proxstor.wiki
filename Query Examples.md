@@ -95,3 +95,15 @@ ProxStor only exposes information on another user if an established "knows" rela
     locationiId: {starbucks_id}    
 }
 ```
+
+##### Who has been here recently?
+This is a form of the 'who is here' query, but in this query specify a dateStart of "recent". Do not specify a dateEnd and ProxStor will interpret this as an query from dateStart through current and return all individuals of greater than or equal knows strength who were checked in during the interval [dateStart, current).
+```
+/query/user
+
+{
+    userId: {my_id}
+    strength: {strength}
+    dateStart: {date_recent}
+}
+```
