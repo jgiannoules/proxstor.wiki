@@ -9,7 +9,7 @@ All these queries return a Locality {,list}. The returned Locality indicates the
 Although all queries return Locality lists, these queries answer questions central to "where" someone is located.
 
 ##### Where is Bob?
-Here the /checkin URI is used to obtain the active (if any) Locality for Bob.
+Here the /checkin URI is used to obtain the active (if any) Locality for Bob. This is a simplified interface offered as an alternative to the query URI.
 ```
 /checkin/user/{bob_id}
 ```
