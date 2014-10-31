@@ -69,7 +69,6 @@ Simply emphasize that the id is important here, not that it is the submitters id
     dateEnd: {datetime_evening_end}
 }
 ```
-##### Where does Lucy typically go on Saturday night?
 
 #### "Who" Queries
 
