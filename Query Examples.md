@@ -16,7 +16,7 @@ The full /query version would look like the below.
 /query
 
 {
-    userid: {bob_id}
+    userId: {bob_id}
 }
 ```
 ##### What is Lucy's movement history?
@@ -27,30 +27,32 @@ Here the /locality URI is used to obtain the Locality history of Lucy. Note that
 ##### Where was I last Friday?
 Here the complex query interface for locality is used. The query itself contains the requester's ID and the starting and ending date/time. An application requesting the information must compute these date/time values from the user's request for 'last Friday'.
 ```
-/query/locality
+/query
 
 {
-    userid: {my_id}
-    start: {datetime_friday_start}
-    end: {datetime_friday_end}
+    userId: {my_id}
+    dateStart: {datetime_friday_start}
+    dateEnd: {datetime_friday_end}
 }
 ```
 ##### Where are my close friends?
 
 ```
-/query/locality/knows
+/query
 
 {
-    userid: {my_id}
+    userId: {my_id}
     strength: {close_friend_strength}
 }
 ```
 ##### Where are Sally's friends?
 ```
-/query/locality/knows
+Simply emphasize that the id is important here, not that it is the submitters id.
+
+/query
 
 {
-    userid: {sally_id}
+    userId: {sally_id}
     strength: {sally_friend_strength}
 }
 ```
@@ -59,10 +61,10 @@ Here the complex query interface for locality is used. The query itself contains
 /query/locality/knows
 
 {
-    userid: {my_id}
+    userId: {my_id}
     strength: {friend_strength}
-    start: {datetime_evening_start}
-    end: {datetime_evening_end}
+    dateStart: {datetime_evening_start}
+    dateEnd: {datetime_evening_end}
 }
 ```
 ##### Where does Lucy typically go on Saturday night?
