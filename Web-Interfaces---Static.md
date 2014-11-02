@@ -21,7 +21,7 @@ All User actions relative to the URI:
 
  URI      | Method | Header                         | Description
 ----------|--------|--------------------------------|---------------------
-/         | POST   | Content-Type: application/json | add new user;<br>new userid in location header
+/         | POST   | Content-Type: application/json<br>Accept: application/json | add new user;<br>new userid in location header
 /{userid} | GET    | Accept: application/json       | retrieve userid
 /{userid} | PUT    | Content-Type: application/json | update userid user
 /{userid} | DELETE | n/a                            | delete userid user
@@ -60,7 +60,7 @@ Thus all Device actions here are in the context of a single userid.
  URI      | Method | Header                         | Description
 ----------|--------|--------------------------------|---------------------
 /         | GET    | Accept: application/json       | retrieve all userid's devices
-/         | POST   | Content-Type: application/json | add new device to userid;<br>new devid in location header
+/         | POST   | Content-Type: application/json<br>Accept: application/json | add new device to userid;<br>new devid in location header
 /{devid}  | GET    | Accept: application/json       | retrieve single device devid belonging to userid
 /{devid}  | PUT    | Conent-Type: application/json  | update single device devid belonging to userid
 /{devid}  | DELETE | n/a                            | delete userid's single device devid
