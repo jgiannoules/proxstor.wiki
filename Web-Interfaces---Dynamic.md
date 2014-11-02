@@ -24,8 +24,8 @@ URI | Method | Header | Description
 /{sensorid} | DELETE | | Shortcut for device to report no longer sensing {sensorid}
 Here a device (devid) reports detecting a sensor or environmental artifact. The device is used by a User, and the sensor is in a Location. ProxStor will create a Locality instance associated with the User referencing the Location.
 
-See Sensor<br>
-See Locality
+See [[ Sensor ]]<br>
+See [[ Locality ]]
 
 #### User Check-in Actions
 
