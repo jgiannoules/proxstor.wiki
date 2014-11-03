@@ -154,6 +154,21 @@ Thus all Sensor actions here are in the context of a single locid.
 
 Sensor is a Vertex in the graph. Refer to [[ Sensor ]] representation.
 
+#### Search Actions
+
+All Search actions relative to the URI:
+```
+/proxstor-webapp/api/search
+```
+
+ URI        | Method | Header                         | Description
+------------|--------|--------------------------------|---------------------
+/users      | POST   | Content-Type: application/json<br>Accept: application/json | search users
+/devices    | POST   | Content-Type: application/json<br>Accept: application/json | search devices
+/locations  | POST   | Content-Type: application/json<br>Accept: application/json | search locations
+/sensors    | POST   | Content-Type: application/json<br>Accept: application/json | search sensors
+
+All POSTed data is partially specified representation of the respective object. 
 
 #### Locality Actions
 
