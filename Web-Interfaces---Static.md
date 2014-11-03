@@ -8,6 +8,7 @@ The static components of the Web Interface provide CRUD interfaces for:
  * [Nearby](#location-nearby)
 * [Sensors](#sensors-actions)
 * [Search](#search-actions)
+* [Locality](#locality-actions)
 * [ProxStor Administration](#administrative-actions)
 
 Search actions are siloed to a specific object type (User, Devices, ...) while static component queries are formed with URI constructs. The static data returned has context assumed from the clients query. For example, querying ProxStor for all Users userId knows with a certain strength minStrength will return an array of Users without supporting metadata.
@@ -152,6 +153,26 @@ Thus all Sensor actions here are in the context of a single locid.
 /{sensorid} | DELETE | n/a                            | delete locid's single sensor sensorid
 
 Sensor is a Vertex in the graph. Refer to [[ Sensor ]] representation.
+
+
+#### Locality Actions
+
+A Locality represents the bringing together of a device and a sensor (or a user and a location). The ProxStor system collects these localities through its lifetime. These are used to answer questions about a user's current and historic locations.
+
+Manipulating a Locality is not very useful by itself (that's what checkin is for). These operations are provided mainly for development and testing purposes.
+
+All Locality related operations are relative to the URI:
+````
+/proxstor-webapp/api/locality
+````
+
+URI | Method | Header | Description
+----|--------|--------|------------
+/   | POST   | Content-Type: application/json<br>Accept: application/json | add new Locality<br><br>If valid, returns Locality instance
+/{localityid} | GET | Accept: application/json | retrieve {locationid} Locality
+/{localityid} | PUT | Content-Type: application/json | Update {localityid} Locality
+/{localityid} | DELETE |  | remove Locality {localityid} from the database
+/user/{userid} | GET | Accept: application/json | retrieve {userid} User's Locality history (max 1024)
 
 
 #### Administrative Actions
