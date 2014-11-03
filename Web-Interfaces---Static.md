@@ -146,7 +146,7 @@ Thus all Sensor actions here are in the context of a single locid.
  URI        | Method | Header                         | Description
 ------------|--------|--------------------------------|---------------------
 /           | GET    | Accept: application/json       | retrieve all locid's sensors
-/           | POST   | Content-Type: application/json | add new sensor to locid;<br>new sensorid in location header
+/           | POST   | Content-Type: application/json<br>Accept: application/json | add new sensor to locid;<br>new sensorid in location header
 /{sensorid} | GET    | Accept: application/json       | retrieve single sensor sensorid belonging to locid
 /{sensorid} | PUT    | Conent-Type: application/json  | update single sensor sensorid belonging to locid
 /{sensorid} | DELETE | n/a                            | delete locid's single sensor sensorid
