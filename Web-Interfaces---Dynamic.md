@@ -2,7 +2,6 @@ The dynamic components of the Web Interface provide the following operations:
 
 * [Device Check-in](#device-check-in-actions) reporting a sensor or environmental artifact
 * [User Check-in](#user-check-in-actions) to a location
-* [Locality] (#locality-actions)
 * [Query] (#query-actions)
   * [Fixed Format] (#fixed-format)
   * [Complex] (#complex)
@@ -41,27 +40,6 @@ URI | Method | Header | Description
 /location/{locid}/   | DELETE |  | report that user {userid} no longer in location {locid}
 
 Here a User (userid) reports being in Location {locid}. The request is taken literally. ProxStor will create a Locality instance associated with the User referencing the Location.
-
-#### Locality Actions
-
-A Locality represents the bringing together of a device and a sensor (or a user and a location). The ProxStor system collects these localities through its lifetime. These are used to answer questions about a user's current and historic locations.
-
-Manipulating a Locality is not very useful by itself (that's what checkin is for). These operations are provided mainly for development and testing purposes.
-
-This is arguably a _static_ interface, but it is being lumped into the Dynamic interfaces.
-
-All Locality related operations are relative to the URI:
-````
-/proxstor-webapp/api/locality
-````
-
-URI | Method | Header | Description
-----|--------|--------|------------
-/   | POST   | Content-Type: application/json<br>Accept: application/json | add new Locality<br><br>If valid, returns Locality instance
-/{localityid} | GET | Accept: application/json | retrieve {locationid} Locality
-/{localityid} | PUT | Content-Type: application/json | Update {localityid} Locality
-/{localityid} | DELETE |  | remove Locality {localityid} from the database
-/user/{userid} | GET | Accept: application/json | retrieve {userid} User's Locality history (max 1024)
 
 #### Query Actions
 
