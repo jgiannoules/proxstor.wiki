@@ -57,6 +57,11 @@ The project includes the following software components:
 * [[ Query Examples ]]
 * [[ Evolution ]]
 
+### Report
+
+ProxStor is the project backing my Master's Report.
+
+See [[ Report ]] for more information.
 
 ### Resources
 
