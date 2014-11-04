@@ -10,3 +10,10 @@ My Master's Report is on ProxStor:
 
 The paper itself is based on the Microsoft Word 2010 template provided by the University of Texas.
 
+The document in Microsoft Word format: [ProxStor.docx](https://github.com/jgiannoules/proxstor/blob/master/paper/ProxStor.docx)
+
+Final submitted report (PDF): [giannoules_report_20149.pdf]
+
+Drafts:
+* [2014-11-03](https://github.com/jgiannoules/proxstor/blob/master/paper/drafts/giannoules_report_20149-DRAFT-20141103.pdf)
+* [2014-11-04](https://github.com/jgiannoules/proxstor/blob/master/paper/drafts/giannoules_report_20149-DRAFT-20141104.pdf)
