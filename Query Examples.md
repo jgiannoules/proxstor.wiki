@@ -81,6 +81,7 @@ All these queries answer questions central to "who" is somewhere.
 
 {
     userId: {my_id}
+    locationId: {here_locid}
     strength: {strength_nonzero}
 }
 ```
@@ -92,7 +93,7 @@ Find everyone, regardless of whether you know them, who is at Starbuck's. To fin
 {
     userId: {my_id}
     strength: 0
-    locationiId: {starbucks_id}
+    locationId: {starbucks_id}
 }
 ```
 
@@ -103,6 +104,7 @@ This is a form of the 'who is here' query, but in this query specify a dateStart
 
 {
     userId: {my_id}
+    locationId: {here_locid}
     strength: {strength} (0 for all, regardless of knows relationship)
     dateStart: {date_recent}
 }
