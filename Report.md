@@ -14,4 +14,6 @@ Report in Microsoft Word format: [ProxStor.docx](https://github.com/jgiannoules/
 
 Drafts (PDF format):
 * [2014-11-03](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141103.pdf)
-* [2014-11-04](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141104.pdf)
+* [2014-11-04](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-
+DRAFT-20141104.pdf)
+* [2014-11-06](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141106.pdf)
