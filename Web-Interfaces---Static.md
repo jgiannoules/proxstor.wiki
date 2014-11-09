@@ -138,7 +138,7 @@ Nearby is an Edge in the graph with a "distance" property.
 
 #### Environmental Actions
 
-All Sensor actions relative to the URI:
+All Envirnomental actions relative to the URI:
 ```
 /proxstor-webapp/api/location/{locid}/environmental
 ```
@@ -147,10 +147,10 @@ Thus all Environmental actions here are in the context of a single locid.
  URI        | Method | Header                         | Description
 ------------|--------|--------------------------------|---------------------
 /           | GET    | Accept: application/json       | retrieve all locid's environmentals
-/           | POST   | Content-Type: application/json<br>Accept: application/json | add new environmental to locid;<br>new sensorid in location header
-/{sensorid} | GET    | Accept: application/json       | retrieve single sensor environmentalid belonging to locid
-/{sensorid} | PUT    | Conent-Type: application/json  | update single environmental environmentalid belonging to locid
-/{sensorid} | DELETE | n/a                            | delete locid's single environmental environmentalid
+/           | POST   | Content-Type: application/json<br>Accept: application/json | add new environmental to locid;<br>new environmentalid in location header
+/{environmentalid} | GET    | Accept: application/json       | retrieve single environmental environmentalid belonging to locid
+/{environmentalid} | PUT    | Content-Type: application/json  | update single environmental environmentalid belonging to locid
+/{environmentalid} | DELETE | n/a                            | delete locid's single environmental environmentalid
 
 Environmental is a Vertex in the graph. Refer to [[ environmental ]] representation.
 
@@ -166,13 +166,13 @@ All Search actions relative to the URI:
 /users      | POST   | Content-Type: application/json<br>Accept: application/json | search users
 /devices    | POST   | Content-Type: application/json<br>Accept: application/json | search devices
 /locations  | POST   | Content-Type: application/json<br>Accept: application/json | search locations
-/sensors    | POST   | Content-Type: application/json<br>Accept: application/json | search sensors
+/environmentals    | POST   | Content-Type: application/json<br>Accept: application/json | search environmentals
 
 All POSTed data is partially specified representation of the respective object. 
 
 #### Locality Actions
 
-A Locality represents the bringing together of a device and a sensor (or a user and a location). The ProxStor system collects these localities through its lifetime. These are used to answer questions about a user's current and historic locations.
+A Locality represents the bringing together of a device and a environmental (or a user and a location). The ProxStor system collects these localities through its lifetime. These are used to answer questions about a user's current and historic locations.
 
 Manipulating a Locality is not very useful by itself (that's what checkin is for). These operations are provided mainly for development and testing purposes.
 
