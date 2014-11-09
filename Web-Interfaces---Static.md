@@ -152,7 +152,7 @@ Thus all Environmental actions here are in the context of a single locid.
 /{environmentalid} | PUT    | Content-Type: application/json  | update single environmental environmentalid belonging to locid
 /{environmentalid} | DELETE | n/a                            | delete locid's single environmental environmentalid
 
-Environmental is a Vertex in the graph. Refer to [[ environmental ]] representation.
+Environmental is a Vertex in the graph. Refer to [[ Environmental ]] representation.
 
 #### Search Actions
 
