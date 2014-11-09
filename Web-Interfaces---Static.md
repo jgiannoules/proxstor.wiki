@@ -136,7 +136,7 @@ A couple of details to note:
 
 Nearby is an Edge in the graph with a "distance" property.
 
-#### Environmentals Actions
+#### Environmental Actions
 
 All Sensor actions relative to the URI:
 ```
