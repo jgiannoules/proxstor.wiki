@@ -6,7 +6,7 @@ The static components of the Web Interface provide CRUD interfaces for:
 * [Locations](#locations-actions)
  * [Within](#location-within)
  * [Nearby](#location-nearby)
-* [Sensors](#sensors-actions)
+* [Environmental](#environmental-actions)
 * [Search](#search-actions)
 * [Locality](#locality-actions)
 * [ProxStor Administration](#administrative-actions)
@@ -136,23 +136,23 @@ A couple of details to note:
 
 Nearby is an Edge in the graph with a "distance" property.
 
-#### Sensors Actions
+#### Environmentals Actions
 
 All Sensor actions relative to the URI:
 ```
-/proxstor-webapp/api/location/{locid}/sensor
+/proxstor-webapp/api/location/{locid}/environmental
 ```
-Thus all Sensor actions here are in the context of a single locid.
+Thus all Environmental actions here are in the context of a single locid.
 
  URI        | Method | Header                         | Description
 ------------|--------|--------------------------------|---------------------
-/           | GET    | Accept: application/json       | retrieve all locid's sensors
-/           | POST   | Content-Type: application/json<br>Accept: application/json | add new sensor to locid;<br>new sensorid in location header
-/{sensorid} | GET    | Accept: application/json       | retrieve single sensor sensorid belonging to locid
-/{sensorid} | PUT    | Conent-Type: application/json  | update single sensor sensorid belonging to locid
-/{sensorid} | DELETE | n/a                            | delete locid's single sensor sensorid
+/           | GET    | Accept: application/json       | retrieve all locid's environmentals
+/           | POST   | Content-Type: application/json<br>Accept: application/json | add new environmental to locid;<br>new sensorid in location header
+/{sensorid} | GET    | Accept: application/json       | retrieve single sensor environmentalid belonging to locid
+/{sensorid} | PUT    | Conent-Type: application/json  | update single environmental environmentalid belonging to locid
+/{sensorid} | DELETE | n/a                            | delete locid's single environmental environmentalid
 
-Sensor is a Vertex in the graph. Refer to [[ Sensor ]] representation.
+Environmental is a Vertex in the graph. Refer to [[ environmental ]] representation.
 
 #### Search Actions
 
