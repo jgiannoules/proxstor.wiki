@@ -18,3 +18,4 @@ Drafts (PDF format):
 DRAFT-20141104.pdf)
 * [2014-11-06](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141106.pdf)
 * [2014-11-07](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141107.pdf)
+* [2014-11-09](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141109.pdf)
