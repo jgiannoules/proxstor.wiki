@@ -12,7 +12,7 @@ The paper itself is based on the Microsoft Word 2010 template provided by the Un
 
 Report in Microsoft Word format: [ProxStor.docx](https://github.com/jgiannoules/proxstor/blob/master/report/proxstor.docx)
 
-[Final Report (2014-12-02)](https://github.com/jgiannoules/proxstor/blob/master/report/release/giannoules_report_20149.pdf)
+[Final Report](https://github.com/jgiannoules/proxstor/blob/master/report/release/giannoules_report_20149.pdf) (2014-12-02)
 
 Drafts (PDF format):
 * [2014-11-03](https://github.com/jgiannoules/proxstor/blob/master/report/drafts/giannoules_report_20149-DRAFT-20141103.pdf)
