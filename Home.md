@@ -3,11 +3,11 @@ Welcome to the proxstor wiki!
 Proxstor is a system for flexible scalable proximity data storage & analysis processing.
 
 ```ascii
-   < client >                  Android, iOS, Web, any
-       |
-  < cloud api >                RESTful (Jersey + Tinkerpop)
-       |
-< propery graph db >           OrientDB, neo4j, ...
+    < client >                  Android, iOS, Web, any
+        |
+  < cloud api >                 RESTful (Jersey + Tinkerpop)
+        |
+< property graph db >           OrientDB, neo4j, ...
                 
 ```
 
